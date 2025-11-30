@@ -1,0 +1,33 @@
+# Core data packages
+pandas
+asyncpg>=0.27.0
+great-expectations
+pyspark
+delta-spark
+
+# Database drivers
+psycopg2-binary
+pymysql
+
+# Cloud & Storage
+minio
+s3fs
+boto3
+apache-airflow-providers-amazon
+apache-airflow-providers-postgres
+apache-airflow-providers-celery
+apache-airflow-providers-fab
+apache-airflow-providers-apache-spark
+
+# Data formats
+pyarrow
+fsspec
+
+# Messaging
+kafka-python
+
+# Utilities
+pyyaml
+python-dotenv
+synthetic-data-crafter
+openpyxl
