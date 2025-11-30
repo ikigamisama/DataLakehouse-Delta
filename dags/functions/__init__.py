@@ -84,10 +84,16 @@ def generate_sample_data():
                 "options": {}
             },
             {
-                "label": "email_address",
+                "label": "email",
                 "key_label": "email_address",
                 "group": "it",
                 "options": {}
+            },
+            {
+                "label": "phone",
+                "key_label": "phone",
+                "group": "location",
+                "options": {'format': '+639#########'}
             },
             {
                 "label": "registration_date",

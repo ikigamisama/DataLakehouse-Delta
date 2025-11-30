@@ -1,4088 +1,1028 @@
 [
   {
-    "product_id": "PROD-92036",
-    "product_name": "Pride and Prejudice by Jane Austen",
-    "category": "Books and Media",
-    "price": "828.63",
-    "stock_quantity": 36,
-    "supplier": "Dixon-Dixon",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-13523",
-    "product_name": "Cuticle Remover",
-    "category": "Health and Beauty",
-    "price": "626.76",
-    "stock_quantity": 73,
-    "supplier": "Swanson, Swanson and Swanson",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-47601",
-    "product_name": "Bluetooth FM Transmitter",
-    "category": "Electronics",
-    "price": "873.03",
-    "stock_quantity": 33,
-    "supplier": "Lang-Lang",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-65941",
-    "product_name": "The Importance of Being Earnest by Oscar Wilde",
-    "category": "Books and Media",
-    "price": "206.13",
-    "stock_quantity": 65,
-    "supplier": "Watson-Watson",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-74941",
-    "product_name": "Tea Tree Shampoo",
-    "category": "Health and Beauty",
-    "price": "213.86",
-    "stock_quantity": 71,
-    "supplier": "Hawkins, Hawkins and Hawkins",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-53164",
-    "product_name": "Foot Scrub",
-    "category": "Health and Beauty",
-    "price": "447.79",
-    "stock_quantity": 47,
-    "supplier": "Bates LLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-55792",
-    "product_name": "Smart Scale",
-    "category": "Electronics",
-    "price": "513.36",
-    "stock_quantity": 45,
-    "supplier": "Floresca PLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-68560",
-    "product_name": "Floral Print Wrap Skirt",
-    "category": "Apparel and Fashion",
-    "price": "491.57",
-    "stock_quantity": 27,
-    "supplier": "Barber-Barber",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-23166",
-    "product_name": "LEGO Marvel Avengers Iron Man Hall of Armor Building Kit",
-    "category": "Toys and Games",
-    "price": "108.98",
-    "stock_quantity": 35,
-    "supplier": "Ordo\u00f1ez, Ordo\u00f1ez and Ordo\u00f1ez",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-49192",
-    "product_name": "Rustic Wooden Dining Table",
-    "category": " Furniture and Home Decor",
-    "price": "33.12",
-    "stock_quantity": 9,
-    "supplier": "Arroyo-Arroyo",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-41187",
-    "product_name": "TRX All In One Home Gym Bundle",
-    "category": " Sports and Outdoor Equipment",
-    "price": "948.56",
-    "stock_quantity": 82,
-    "supplier": "Lang-Lang",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-81025",
-    "product_name": "Hasbro Gaming Connect 4 Game",
-    "category": "Toys and Games",
-    "price": "19.80",
-    "stock_quantity": 33,
-    "supplier": "Hill-Hill",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-65703",
-    "product_name": "Eyelash Serum",
-    "category": "Health and Beauty",
-    "price": "994.02",
-    "stock_quantity": 19,
-    "supplier": "Balagtas Inc",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-24290",
-    "product_name": "Dog Crate",
-    "category": " Pet Supplies",
-    "price": "495.95",
-    "stock_quantity": 56,
-    "supplier": "Cortez, Cortez and Cortez",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-54981",
-    "product_name": "The Stand by Stephen King",
-    "category": "Books and Media",
-    "price": "187.50",
-    "stock_quantity": 87,
-    "supplier": "Yates, Yates and Yates",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-47579",
-    "product_name": "Cat Toy Set",
-    "category": " Pet Supplies",
-    "price": "216.09",
-    "stock_quantity": 1,
-    "supplier": "Henderson-Henderson",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-15293",
-    "product_name": "Vintage Area Rug",
-    "category": " Furniture and Home Decor",
-    "price": "535.01",
-    "stock_quantity": 17,
-    "supplier": "Simpson-Simpson",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-30808",
-    "product_name": "Small Animal Hay Rack",
-    "category": " Pet Supplies",
-    "price": "822.20",
-    "stock_quantity": 96,
-    "supplier": "Washington Group",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-68587",
-    "product_name": "Farmhouse Style Dining Chairs",
-    "category": " Furniture and Home Decor",
-    "price": "771.54",
-    "stock_quantity": 24,
-    "supplier": "Dalton Inc",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-43909",
-    "product_name": "Hand Peel Mask",
-    "category": "Health and Beauty",
-    "price": "445.55",
-    "stock_quantity": 35,
-    "supplier": "Contreras, Contreras and Contreras",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-55859",
-    "product_name": "Smart Doorbell",
-    "category": "Electronics",
-    "price": "936.82",
-    "stock_quantity": 5,
-    "supplier": "Brock-Brock",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-97074",
-    "product_name": "Body Scrub",
-    "category": "Health and Beauty",
-    "price": "949.03",
-    "stock_quantity": 90,
-    "supplier": "Guzman LLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-60285",
-    "product_name": "Drones",
-    "category": "Electronics",
-    "price": "112.08",
-    "stock_quantity": 83,
-    "supplier": "De Castro-De Castro",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-13966",
-    "product_name": "Wrap Maxi Dress",
-    "category": "Apparel and Fashion",
-    "price": "193.69",
-    "stock_quantity": 1,
-    "supplier": "Mcguire PLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-92734",
-    "product_name": "Intex Explorer K2 Kayak",
-    "category": " Sports and Outdoor Equipment",
-    "price": "450.75",
-    "stock_quantity": 100,
-    "supplier": "Howard LLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-47384",
-    "product_name": "Floral Print Blouse",
-    "category": "Apparel and Fashion",
-    "price": "737.89",
-    "stock_quantity": 12,
-    "supplier": "Hess Inc",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-58607",
-    "product_name": "Smart Lock",
-    "category": "Electronics",
-    "price": "914.27",
-    "stock_quantity": 71,
-    "supplier": "Dela Cruz-Dela Cruz",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-57263",
-    "product_name": "Fish Tank Plant Decorations",
-    "category": " Pet Supplies",
-    "price": "911.73",
-    "stock_quantity": 47,
-    "supplier": "Decker, Decker and Decker",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-94712",
-    "product_name": "LEGO Ideas Ship in a Bottle Expert Building Kit",
-    "category": "Toys and Games",
-    "price": "198.67",
-    "stock_quantity": 25,
-    "supplier": "Hancock-Hancock",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-68604",
-    "product_name": "Vintage Accent Chair",
-    "category": " Furniture and Home Decor",
-    "price": "196.99",
-    "stock_quantity": 32,
-    "supplier": "Arias Ltd",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-13743",
-    "product_name": "Cable Knit Beanie",
-    "category": "Apparel and Fashion",
-    "price": "483.33",
-    "stock_quantity": 81,
-    "supplier": "Kennedy-Kennedy",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-43846",
-    "product_name": "Gulliver's Travels by Jonathan Swift",
-    "category": "Books and Media",
-    "price": "915.61",
-    "stock_quantity": 70,
-    "supplier": "Garner-Garner",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-94402",
-    "product_name": "LEGO Marvel Avengers Iron Man Helmet Building Kit",
-    "category": "Toys and Games",
-    "price": "741.08",
-    "stock_quantity": 6,
-    "supplier": "Andrade, Andrade and Andrade",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-93339",
-    "product_name": "V-Neck Sweater",
-    "category": "Apparel and Fashion",
-    "price": "967.59",
-    "stock_quantity": 58,
-    "supplier": "Hernandez, Hernandez and Hernandez",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-47426",
-    "product_name": "Smart Thermostat",
-    "category": "Electronics",
-    "price": "477.53",
-    "stock_quantity": 44,
-    "supplier": "Combs-Combs",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-44438",
-    "product_name": "Detoxifying Clay Mask",
-    "category": "Health and Beauty",
-    "price": "788.98",
-    "stock_quantity": 38,
-    "supplier": "Walsh, Walsh and Walsh",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-32593",
-    "product_name": "Electric Gravy Warmer",
-    "category": " Kitchen Appliances",
-    "price": "389.47",
-    "stock_quantity": 84,
-    "supplier": "Phillips, Phillips and Phillips",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-46597",
-    "product_name": "Desk Drawer Liner",
-    "category": "Office Supplies",
-    "price": "622.57",
-    "stock_quantity": 63,
-    "supplier": "Mcdaniel LLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-18623",
-    "product_name": "Osprey Packs Daylite Plus Daypack",
-    "category": " Sports and Outdoor Equipment",
-    "price": "11.79",
-    "stock_quantity": 77,
-    "supplier": "Ramirez Ltd",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-75820",
-    "product_name": "Portable Power Bank",
-    "category": "Electronics",
-    "price": "37.42",
-    "stock_quantity": 49,
-    "supplier": "Stanley-Stanley",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-06025",
-    "product_name": "Gaiam Essentials Yoga Block",
-    "category": " Sports and Outdoor Equipment",
-    "price": "573.15",
-    "stock_quantity": 64,
-    "supplier": "Hancock-Hancock",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-34800",
-    "product_name": "Bread Machine",
-    "category": " Kitchen Appliances",
-    "price": "120.79",
-    "stock_quantity": 32,
-    "supplier": "Oliver PLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-86565",
-    "product_name": "Electric Food Steamer",
-    "category": " Kitchen Appliances",
-    "price": "403.19",
-    "stock_quantity": 63,
-    "supplier": "Fowler Group",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-02990",
-    "product_name": "Fisher-Price Little People Big Helpers Home Playset",
-    "category": "Toys and Games",
-    "price": "958.01",
-    "stock_quantity": 31,
-    "supplier": "Lagman-Lagman",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-52102",
-    "product_name": "Hair Spray",
-    "category": "Health and Beauty",
-    "price": "232.40",
-    "stock_quantity": 6,
-    "supplier": "Griffith, Griffith and Griffith",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-63387",
-    "product_name": "Presentation Pointer",
-    "category": "Office Supplies",
-    "price": "930.40",
-    "stock_quantity": 74,
-    "supplier": "Summers-Summers",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-75497",
-    "product_name": "Vintage Chest Coffee Table",
-    "category": " Furniture and Home Decor",
-    "price": "992.39",
-    "stock_quantity": 50,
-    "supplier": "Anthony-Anthony",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-32048",
-    "product_name": "Electric Gravy Warmer",
-    "category": " Kitchen Appliances",
-    "price": "604.15",
-    "stock_quantity": 45,
-    "supplier": "Holloway, Holloway and Holloway",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-06888",
-    "product_name": "Vintage Accent Chair",
-    "category": " Furniture and Home Decor",
-    "price": "333.02",
-    "stock_quantity": 41,
-    "supplier": "Cain-Cain",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-98885",
-    "product_name": "Coastal Style Dining Table",
-    "category": " Furniture and Home Decor",
-    "price": "337.27",
-    "stock_quantity": 53,
-    "supplier": "Maxwell-Maxwell",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-88742",
-    "product_name": "Moisturizing Cream",
-    "category": "Health and Beauty",
-    "price": "409.05",
-    "stock_quantity": 28,
-    "supplier": "Thornton-Thornton",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-19656",
-    "product_name": "Desk Pen and Pencil Holder",
-    "category": "Office Supplies",
-    "price": "611.33",
-    "stock_quantity": 23,
-    "supplier": "Garrett-Garrett",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-04223",
-    "product_name": "Desk Drawer Liner",
-    "category": "Office Supplies",
-    "price": "933.34",
-    "stock_quantity": 65,
-    "supplier": "Velez and Sons",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-67456",
-    "product_name": "Detoxifying Clay Mask",
-    "category": "Health and Beauty",
-    "price": "755.34",
-    "stock_quantity": 31,
-    "supplier": "Obrien-Obrien",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-38001",
-    "product_name": "Smart Speaker",
-    "category": "Electronics",
-    "price": "755.10",
-    "stock_quantity": 61,
-    "supplier": "Daniels-Daniels",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-36665",
-    "product_name": "Electric Spice Grinder",
-    "category": " Kitchen Appliances",
-    "price": "633.93",
-    "stock_quantity": 34,
-    "supplier": "Dillon Ltd",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-58239",
-    "product_name": "Wireless Gaming Mouse",
-    "category": "Electronics",
-    "price": "42.80",
-    "stock_quantity": 1,
-    "supplier": "Hawkins, Hawkins and Hawkins",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-77965",
-    "product_name": "Sleeveless Blouse",
-    "category": "Apparel and Fashion",
-    "price": "656.53",
-    "stock_quantity": 70,
-    "supplier": "Neal Group",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-40735",
-    "product_name": "Industrial Style Bar Stools",
-    "category": " Furniture and Home Decor",
-    "price": "936.71",
-    "stock_quantity": 2,
-    "supplier": "Duran, Duran and Duran",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-08972",
-    "product_name": "Desk Name Plate",
-    "category": "Office Supplies",
-    "price": "512.54",
-    "stock_quantity": 95,
-    "supplier": "Bryant-Bryant",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-18447",
-    "product_name": "Vintage Accent Chair",
-    "category": " Furniture and Home Decor",
-    "price": "99.07",
-    "stock_quantity": 82,
-    "supplier": "Hampton-Hampton",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-26749",
-    "product_name": "Midi Pencil Skirt",
-    "category": "Apparel and Fashion",
-    "price": "485.30",
-    "stock_quantity": 22,
-    "supplier": "Flores-Flores",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-56099",
-    "product_name": "Hot Wheels 20 Car Gift Pack",
-    "category": "Toys and Games",
-    "price": "854.13",
-    "stock_quantity": 59,
-    "supplier": "Ford-Ford",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-42104",
-    "product_name": "Desk Keyboard and Mouse Tray",
-    "category": "Office Supplies",
-    "price": "506.95",
-    "stock_quantity": 49,
-    "supplier": "Patrick, Patrick and Patrick",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-21044",
-    "product_name": "Cuticle Oil",
-    "category": "Health and Beauty",
-    "price": "816.92",
-    "stock_quantity": 18,
-    "supplier": "Massey Ltd",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-96477",
-    "product_name": "Hasbro Gaming Operation Pet Scan Board Game",
-    "category": "Toys and Games",
-    "price": "745.70",
-    "stock_quantity": 67,
-    "supplier": "Velasquez Inc",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-65454",
-    "product_name": "Teeth Whitening Strips",
-    "category": "Health and Beauty",
-    "price": "793.99",
-    "stock_quantity": 7,
-    "supplier": "Hampton LLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-42149",
-    "product_name": "Spalding NBA Street Basketball",
-    "category": " Sports and Outdoor Equipment",
-    "price": "875.04",
-    "stock_quantity": 34,
-    "supplier": "Samonte-Samonte",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-47899",
-    "product_name": "Polo Shirt",
-    "category": "Apparel and Fashion",
-    "price": "770.59",
-    "stock_quantity": 30,
-    "supplier": "Rivas LLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-85726",
-    "product_name": "Fisher-Price Linkimals Smooth Moves Sloth",
-    "category": "Toys and Games",
-    "price": "153.71",
-    "stock_quantity": 27,
-    "supplier": "Garner, Garner and Garner",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-53491",
-    "product_name": "Coleman Portable Camping Chair with Built-in Cooler",
-    "category": " Sports and Outdoor Equipment",
-    "price": "700.99",
-    "stock_quantity": 6,
-    "supplier": "Delgado Inc",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-09825",
-    "product_name": "Pleated Maxi Dress",
-    "category": "Apparel and Fashion",
-    "price": "484.72",
-    "stock_quantity": 27,
-    "supplier": "Rios-Rios",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-27599",
-    "product_name": "Osprey Packs Daylite Plus Daypack",
-    "category": " Sports and Outdoor Equipment",
-    "price": "312.07",
-    "stock_quantity": 75,
-    "supplier": "Gallagher-Gallagher",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-99075",
-    "product_name": "Puffer Jacket",
-    "category": "Apparel and Fashion",
-    "price": "247.26",
-    "stock_quantity": 57,
-    "supplier": "Chambers, Chambers and Chambers",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-35461",
-    "product_name": "Tess of the d'Urbervilles by Thomas Hardy",
-    "category": "Books and Media",
-    "price": "888.57",
-    "stock_quantity": 66,
-    "supplier": "Foster Inc",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-98795",
-    "product_name": "Countertop Oven",
-    "category": " Kitchen Appliances",
-    "price": "893.79",
-    "stock_quantity": 28,
-    "supplier": "Wu-Wu",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-78940",
-    "product_name": "Eyebrow Serum",
-    "category": "Health and Beauty",
-    "price": "361.71",
-    "stock_quantity": 77,
-    "supplier": "Combs-Combs",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-78463",
-    "product_name": "Modern Coffee Table",
-    "category": " Furniture and Home Decor",
-    "price": "947.21",
-    "stock_quantity": 28,
-    "supplier": "Brooks Group",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-64678",
-    "product_name": "Bluetooth FM Receiver",
-    "category": "Electronics",
-    "price": "517.63",
-    "stock_quantity": 9,
-    "supplier": "Melton, Melton and Melton",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-30355",
-    "product_name": "Wireless Charger",
-    "category": "Electronics",
-    "price": "711.13",
-    "stock_quantity": 39,
-    "supplier": "Blake and Sons",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-16883",
-    "product_name": "Fitness Smartwatch",
-    "category": "Electronics",
-    "price": "213.55",
-    "stock_quantity": 90,
-    "supplier": "Neal-Neal",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-33455",
-    "product_name": "Callaway Golf Supersoft Golf Balls",
-    "category": " Sports and Outdoor Equipment",
-    "price": "484.77",
-    "stock_quantity": 47,
-    "supplier": "Daniel and Sons",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-95779",
-    "product_name": "Small Animal Exercise Ball",
-    "category": " Pet Supplies",
-    "price": "753.94",
-    "stock_quantity": 75,
-    "supplier": "Gregory and Sons",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-52674",
-    "product_name": "The Importance of Being Earnest by Oscar Wilde",
-    "category": "Books and Media",
-    "price": "575.75",
-    "stock_quantity": 33,
-    "supplier": "Jimenez and Sons",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-56068",
-    "product_name": "Belted Jumpsuit",
-    "category": "Apparel and Fashion",
-    "price": "188.25",
-    "stock_quantity": 75,
-    "supplier": "Yates PLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-22340",
-    "product_name": "Wireless Mouse",
-    "category": "Electronics",
-    "price": "77.86",
-    "stock_quantity": 54,
-    "supplier": "Buchanan-Buchanan",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-19311",
-    "product_name": "Eyebrow Gel",
-    "category": "Health and Beauty",
-    "price": "144.60",
-    "stock_quantity": 7,
-    "supplier": "Houston-Houston",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-59119",
-    "product_name": "Push Pins",
-    "category": "Office Supplies",
-    "price": "456.30",
-    "stock_quantity": 54,
-    "supplier": "Townsend-Townsend",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-96659",
-    "product_name": "Electric Food Steamer",
-    "category": " Kitchen Appliances",
-    "price": "286.42",
-    "stock_quantity": 42,
-    "supplier": "Yap, Yap and Yap",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-44783",
-    "product_name": "The Scarlet Letter by Nathaniel Hawthorne",
-    "category": "Books and Media",
-    "price": "748.06",
-    "stock_quantity": 15,
-    "supplier": "Chase Group",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-02859",
-    "product_name": "The Diary of a Young Girl by Anne Frank",
-    "category": "Books and Media",
-    "price": "587.25",
-    "stock_quantity": 69,
-    "supplier": "Morrison-Morrison",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-68254",
-    "product_name": "Envelopes",
-    "category": "Office Supplies",
-    "price": "883.02",
-    "stock_quantity": 99,
-    "supplier": "Mckinney-Mckinney",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-20328",
-    "product_name": "Sleep Mask",
-    "category": "Health and Beauty",
-    "price": "729.36",
-    "stock_quantity": 97,
-    "supplier": "Pearson Inc",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-29985",
-    "product_name": "Desk Staple Remover",
-    "category": "Office Supplies",
-    "price": "255.69",
-    "stock_quantity": 39,
-    "supplier": "Orozco-Orozco",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-92925",
-    "product_name": "Cuticle Oil",
-    "category": "Health and Beauty",
-    "price": "616.24",
-    "stock_quantity": 54,
-    "supplier": "Wagner-Wagner",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-29808",
-    "product_name": "The War of the Worlds by H.G. Wells",
-    "category": "Books and Media",
-    "price": "504.91",
-    "stock_quantity": 2,
-    "supplier": "Patrick, Patrick and Patrick",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-26278",
-    "product_name": "Facial Roller",
-    "category": "Health and Beauty",
-    "price": "856.47",
-    "stock_quantity": 40,
-    "supplier": "Allen-Allen",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-18102",
-    "product_name": "Plano Angled Tackle System Tackle Box",
-    "category": " Sports and Outdoor Equipment",
-    "price": "627.95",
-    "stock_quantity": 56,
-    "supplier": "Vasquez-Vasquez",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-45275",
-    "product_name": "Notebooks",
-    "category": "Office Supplies",
-    "price": "132.64",
-    "stock_quantity": 35,
-    "supplier": "Stokes, Stokes and Stokes",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-51712",
-    "product_name": "Scissors",
-    "category": "Office Supplies",
-    "price": "538.10",
-    "stock_quantity": 12,
-    "supplier": "Love and Sons",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-91023",
-    "product_name": "Velvet Blazer",
-    "category": "Apparel and Fashion",
-    "price": "832.74",
-    "stock_quantity": 25,
-    "supplier": "Lin Group",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-43275",
-    "product_name": "Panini Press",
-    "category": " Kitchen Appliances",
-    "price": "679.04",
-    "stock_quantity": 5,
-    "supplier": "Montalban-Montalban",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-34330",
-    "product_name": "Electric S'mores Maker",
-    "category": " Kitchen Appliances",
-    "price": "645.02",
-    "stock_quantity": 49,
-    "supplier": "Newman, Newman and Newman",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-50078",
-    "product_name": "UNO Card Game",
-    "category": "Toys and Games",
-    "price": "553.81",
-    "stock_quantity": 52,
-    "supplier": "Becker, Becker and Becker",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-84761",
-    "product_name": "Ribbed Knit Sweater",
-    "category": "Apparel and Fashion",
-    "price": "671.59",
-    "stock_quantity": 6,
-    "supplier": "Watson-Watson",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-30035",
-    "product_name": "PlayStation 5 Console",
-    "category": "Toys and Games",
-    "price": "588.19",
-    "stock_quantity": 8,
-    "supplier": "Walters-Walters",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-71499",
-    "product_name": "Ozark Trail Folding Wagon",
-    "category": " Sports and Outdoor Equipment",
-    "price": "731.15",
-    "stock_quantity": 17,
-    "supplier": "Barker, Barker and Barker",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-48477",
-    "product_name": "Hand Sanitizer",
-    "category": "Health and Beauty",
-    "price": "56.92",
-    "stock_quantity": 48,
-    "supplier": "Callahan Group",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-72653",
-    "product_name": "The Catcher in the Rye by J.D. Salinger",
-    "category": "Books and Media",
-    "price": "658.34",
-    "stock_quantity": 33,
-    "supplier": "Stephens, Stephens and Stephens",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-21197",
-    "product_name": "Desk Organizer",
-    "category": "Office Supplies",
-    "price": "91.46",
-    "stock_quantity": 26,
-    "supplier": "Klein, Klein and Klein",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-93394",
-    "product_name": "Deodorant",
-    "category": "Health and Beauty",
-    "price": "167.35",
-    "stock_quantity": 43,
-    "supplier": "Morris-Morris",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-24908",
-    "product_name": "Smart Plug",
-    "category": "Electronics",
-    "price": "941.23",
-    "stock_quantity": 80,
-    "supplier": "Gross-Gross",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-98101",
-    "product_name": "Desk Lamp",
-    "category": "Office Supplies",
-    "price": "356.63",
-    "stock_quantity": 79,
-    "supplier": "Cooper Group",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-33236",
-    "product_name": "Wireless Gaming Keyboard",
-    "category": "Electronics",
-    "price": "905.59",
-    "stock_quantity": 23,
-    "supplier": "Medina PLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-12583",
-    "product_name": "Wireless Gaming Controller",
-    "category": "Electronics",
-    "price": "27.82",
-    "stock_quantity": 52,
-    "supplier": "Bond, Bond and Bond",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-72111",
-    "product_name": "Dog Agility Training Set",
-    "category": " Pet Supplies",
-    "price": "211.85",
-    "stock_quantity": 13,
-    "supplier": "Herrera, Herrera and Herrera",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-88210",
-    "product_name": "Dog Training Pads",
-    "category": " Pet Supplies",
-    "price": "317.59",
-    "stock_quantity": 97,
-    "supplier": "Wu, Wu and Wu",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-43548",
-    "product_name": "Car Dash Cam",
-    "category": "Electronics",
-    "price": "845.87",
-    "stock_quantity": 49,
-    "supplier": "Leon PLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-43177",
-    "product_name": "Rabbit Water Bottle",
-    "category": " Pet Supplies",
-    "price": "646.12",
-    "stock_quantity": 31,
-    "supplier": "Bell, Bell and Bell",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-54107",
-    "product_name": "LEGO City Monster Truck Building Kit",
-    "category": "Toys and Games",
-    "price": "308.11",
-    "stock_quantity": 29,
-    "supplier": "Wu Ltd",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-66235",
-    "product_name": "Cropped Cable Knit Sweater",
-    "category": "Apparel and Fashion",
-    "price": "43.79",
-    "stock_quantity": 67,
-    "supplier": "Stevenson-Stevenson",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-30091",
-    "product_name": "Wuthering Heights by Emily Bront\u00eb",
-    "category": "Books and Media",
-    "price": "32.92",
-    "stock_quantity": 97,
-    "supplier": "Washington Group",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-18249",
-    "product_name": "BV Bicycle Light Set",
-    "category": " Sports and Outdoor Equipment",
-    "price": "22.97",
-    "stock_quantity": 28,
-    "supplier": "Tapia Group",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-75933",
+    "product_id": "PROD-36585",
     "product_name": "Desk Chair Armrest Pads",
     "category": "Office Supplies",
-    "price": "918.51",
-    "stock_quantity": 57,
-    "supplier": "Klein Group",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-58892",
-    "product_name": "Electric Can Opener",
-    "category": " Kitchen Appliances",
-    "price": "21.83",
-    "stock_quantity": 6,
-    "supplier": "Norman-Norman",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-67834",
-    "product_name": "Mid-Century Modern Desk",
-    "category": " Furniture and Home Decor",
-    "price": "29.09",
-    "stock_quantity": 66,
-    "supplier": "Nelson-Nelson",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-70875",
-    "product_name": "Electric Pizza Oven",
-    "category": " Kitchen Appliances",
-    "price": "480.95",
-    "stock_quantity": 55,
-    "supplier": "King LLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-79447",
-    "product_name": "Velvet Tufted Accent Bench",
-    "category": " Furniture and Home Decor",
-    "price": "137.16",
-    "stock_quantity": 79,
-    "supplier": "Soto PLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-04316",
-    "product_name": "Rattan Hanging Chair",
-    "category": " Furniture and Home Decor",
-    "price": "823.56",
-    "stock_quantity": 80,
-    "supplier": "Trujillo, Trujillo and Trujillo",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-00856",
-    "product_name": "Mid-Century Modern Desk",
-    "category": " Furniture and Home Decor",
-    "price": "226.56",
-    "stock_quantity": 94,
-    "supplier": "Ray, Ray and Ray",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-91020",
-    "product_name": "Shift Dress",
-    "category": "Apparel and Fashion",
-    "price": "931.42",
-    "stock_quantity": 49,
-    "supplier": "Cain-Cain",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-16613",
-    "product_name": "Smartwatch",
-    "category": "Electronics",
-    "price": "259.08",
-    "stock_quantity": 46,
-    "supplier": "Acevedo, Acevedo and Acevedo",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-00553",
-    "product_name": "Scissors",
-    "category": "Office Supplies",
-    "price": "293.18",
-    "stock_quantity": 69,
-    "supplier": "Newton, Newton and Newton",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-58776",
-    "product_name": "Cable Knit Beanie",
-    "category": "Apparel and Fashion",
-    "price": "749.56",
-    "stock_quantity": 43,
-    "supplier": "Warner PLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-62334",
-    "product_name": "Frayed Hem Shorts",
-    "category": "Apparel and Fashion",
-    "price": "219.46",
-    "stock_quantity": 39,
-    "supplier": "Francisco Inc",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-47456",
-    "product_name": "LEGO DUPLO My First Number Train Toy",
-    "category": "Toys and Games",
-    "price": "949.08",
-    "stock_quantity": 22,
-    "supplier": "San Juan LLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-65560",
-    "product_name": "Envelopes",
-    "category": "Office Supplies",
-    "price": "775.93",
-    "stock_quantity": 0,
-    "supplier": "Arellano, Arellano and Arellano",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-34203",
-    "product_name": "Bohemian Style Throw Pillow Covers",
-    "category": " Furniture and Home Decor",
-    "price": "722.44",
-    "stock_quantity": 32,
-    "supplier": "Benitez, Benitez and Benitez",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-23583",
-    "product_name": "Rabbit Water Bottle",
-    "category": " Pet Supplies",
-    "price": "44.19",
-    "stock_quantity": 57,
-    "supplier": "Logan-Logan",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-02900",
-    "product_name": "LEGO DUPLO My First Number Train Toy",
-    "category": "Toys and Games",
-    "price": "361.99",
-    "stock_quantity": 19,
-    "supplier": "Rivas, Rivas and Rivas",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-21430",
-    "product_name": "Bird Cage Perch Covers",
-    "category": " Pet Supplies",
-    "price": "391.80",
-    "stock_quantity": 96,
-    "supplier": "Ca\u00f1ete, Ca\u00f1ete and Ca\u00f1ete",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-54672",
-    "product_name": "Small Animal Tunnel System",
-    "category": " Pet Supplies",
-    "price": "111.14",
-    "stock_quantity": 68,
-    "supplier": "Villanueva, Villanueva and Villanueva",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-80492",
-    "product_name": "Wrap Dress",
-    "category": "Apparel and Fashion",
-    "price": "24.20",
-    "stock_quantity": 4,
-    "supplier": "Mason, Mason and Mason",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-91680",
-    "product_name": "Hooded Sweatshirt",
-    "category": "Apparel and Fashion",
-    "price": "588.45",
-    "stock_quantity": 96,
-    "supplier": "Briggs LLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-18856",
-    "product_name": "Push Pins",
-    "category": "Office Supplies",
-    "price": "659.03",
-    "stock_quantity": 11,
-    "supplier": "Campbell-Campbell",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-35497",
-    "product_name": "Desk Drawer Locking Mechanism",
-    "category": "Office Supplies",
-    "price": "489.27",
-    "stock_quantity": 76,
-    "supplier": "Stewart, Stewart and Stewart",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-19499",
-    "product_name": "Tulle Midi Skirt",
-    "category": "Apparel and Fashion",
-    "price": "611.97",
-    "stock_quantity": 85,
-    "supplier": "Manning, Manning and Manning",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-46389",
-    "product_name": "CAP Barbell Olympic Grip Weight Plates",
-    "category": " Sports and Outdoor Equipment",
-    "price": "548.91",
-    "stock_quantity": 41,
-    "supplier": "Pimentel LLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-97397",
-    "product_name": "Glamorous Crystal Chandelier",
-    "category": " Furniture and Home Decor",
-    "price": "213.95",
-    "stock_quantity": 70,
-    "supplier": "Keller, Keller and Keller",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-24341",
-    "product_name": "Vintage Wooden Chest Coffee Table",
-    "category": " Furniture and Home Decor",
-    "price": "789.77",
-    "stock_quantity": 27,
-    "supplier": "Wall-Wall",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-70781",
-    "product_name": "Tulle Midi Skirt",
-    "category": "Apparel and Fashion",
-    "price": "83.56",
-    "stock_quantity": 45,
-    "supplier": "Davenport and Sons",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-32408",
-    "product_name": "LEGO Marvel Avengers Iron Man Hall of Armor Building Kit",
-    "category": "Toys and Games",
-    "price": "260.50",
-    "stock_quantity": 79,
-    "supplier": "Orozco LLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-82392",
-    "product_name": "Wireless Charging Stand",
-    "category": "Electronics",
-    "price": "108.08",
-    "stock_quantity": 24,
-    "supplier": "Gavina, Gavina and Gavina",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-84883",
-    "product_name": "Rustic Wooden Bedside Table",
-    "category": " Furniture and Home Decor",
-    "price": "224.13",
-    "stock_quantity": 93,
-    "supplier": "Myers Inc",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-27515",
-    "product_name": "Velvet Upholstered Bed Frame",
-    "category": " Furniture and Home Decor",
-    "price": "626.37",
-    "stock_quantity": 52,
-    "supplier": "Stokes Ltd",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-73659",
-    "product_name": "Tufted Velvet Loveseat",
-    "category": " Furniture and Home Decor",
-    "price": "213.60",
-    "stock_quantity": 65,
-    "supplier": "Rubio, Rubio and Rubio",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-94883",
-    "product_name": "Presentation Pointer",
-    "category": "Office Supplies",
-    "price": "855.58",
-    "stock_quantity": 51,
-    "supplier": "Brock, Brock and Brock",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-16233",
-    "product_name": "Cat Collar with Bell",
-    "category": " Pet Supplies",
-    "price": "287.23",
-    "stock_quantity": 21,
-    "supplier": "Glenn LLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-99483",
-    "product_name": "Electric Skillet",
-    "category": " Kitchen Appliances",
-    "price": "389.03",
-    "stock_quantity": 28,
-    "supplier": "Klein-Klein",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-53848",
-    "product_name": "External Hard Drive",
-    "category": "Electronics",
-    "price": "712.52",
-    "stock_quantity": 64,
-    "supplier": "Burke-Burke",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-16778",
-    "product_name": "Whiteboard Eraser",
-    "category": "Office Supplies",
-    "price": "415.08",
-    "stock_quantity": 88,
-    "supplier": "Lam, Lam and Lam",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-84437",
-    "product_name": "Graphic Print T-Shirt",
-    "category": "Apparel and Fashion",
-    "price": "703.65",
-    "stock_quantity": 95,
-    "supplier": "Martin Group",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-66302",
-    "product_name": "Wrap Maxi Dress",
-    "category": "Apparel and Fashion",
-    "price": "368.13",
-    "stock_quantity": 14,
-    "supplier": "Delacruz-Delacruz",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-37104",
-    "product_name": "Dog Training Treat Pouch",
-    "category": " Pet Supplies",
-    "price": "944.60",
-    "stock_quantity": 69,
-    "supplier": "Thompson, Thompson and Thompson",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-66386",
-    "product_name": "Wireless Gaming Controller",
-    "category": "Electronics",
-    "price": "602.83",
-    "stock_quantity": 31,
-    "supplier": "Haynes, Haynes and Haynes",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-57566",
-    "product_name": "Lip Scrub",
-    "category": "Health and Beauty",
-    "price": "596.41",
-    "stock_quantity": 81,
-    "supplier": "Norris LLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-58753",
-    "product_name": "YETI Rambler 20 oz Tumbler",
-    "category": " Sports and Outdoor Equipment",
-    "price": "47.70",
-    "stock_quantity": 47,
-    "supplier": "Bagongbayan Inc",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-59750",
-    "product_name": "Lip Scrub",
-    "category": "Health and Beauty",
-    "price": "375.20",
-    "stock_quantity": 17,
-    "supplier": "Bowers Ltd",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-08171",
-    "product_name": "LEGO Marvel Avengers Iron Man Helmet Building Kit",
-    "category": "Toys and Games",
-    "price": "364.96",
-    "stock_quantity": 67,
-    "supplier": "Clark LLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-06295",
-    "product_name": "Hand Sanitizing Wipes",
-    "category": "Health and Beauty",
-    "price": "995.10",
-    "stock_quantity": 93,
-    "supplier": "Guerra PLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-19457",
-    "product_name": "E-Reader",
-    "category": "Electronics",
-    "price": "755.47",
-    "stock_quantity": 97,
-    "supplier": "Sy, Sy and Sy",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-82893",
-    "product_name": "AmazonBasics Medicine Ball",
-    "category": " Sports and Outdoor Equipment",
-    "price": "39.02",
-    "stock_quantity": 57,
-    "supplier": "Cisneros Group",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-40802",
-    "product_name": "Fisher-Price Laugh & Learn Smart Stages Piggy Bank",
-    "category": "Toys and Games",
-    "price": "713.40",
-    "stock_quantity": 53,
-    "supplier": "Robertson and Sons",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-26109",
-    "product_name": "Bird Seed",
-    "category": " Pet Supplies",
-    "price": "989.12",
-    "stock_quantity": 79,
-    "supplier": "Moreno-Moreno",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-92821",
-    "product_name": "Belted Jumpsuit",
-    "category": "Apparel and Fashion",
-    "price": "260.08",
-    "stock_quantity": 37,
-    "supplier": "Brown, Brown and Brown",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-13568",
-    "product_name": "Pleated Culottes",
-    "category": "Apparel and Fashion",
-    "price": "801.72",
-    "stock_quantity": 8,
-    "supplier": "Sparks-Sparks",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-85603",
-    "product_name": "Bird Bath",
-    "category": " Pet Supplies",
-    "price": "282.22",
-    "stock_quantity": 77,
-    "supplier": "Herrera-Herrera",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-61169",
-    "product_name": "Gaming Console",
-    "category": "Electronics",
-    "price": "159.72",
-    "stock_quantity": 77,
-    "supplier": "Williams LLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-11391",
-    "product_name": "Mini Projector",
-    "category": "Electronics",
-    "price": "842.58",
-    "stock_quantity": 55,
-    "supplier": "Molina-Molina",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-56471",
-    "product_name": "Ravensburger Disney Hocus Pocus: The Game for Witches & Wizards",
-    "category": "Toys and Games",
-    "price": "594.99",
-    "stock_quantity": 43,
-    "supplier": "Sangcopan-Sangcopan",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-94485",
-    "product_name": "Desk Drawer File Organizer",
-    "category": "Office Supplies",
-    "price": "326.88",
-    "stock_quantity": 79,
-    "supplier": "Frazier, Frazier and Frazier",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-37474",
-    "product_name": "Vintage Area Rug",
-    "category": " Furniture and Home Decor",
-    "price": "384.20",
-    "stock_quantity": 61,
-    "supplier": "Singh and Sons",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-80903",
-    "product_name": "Small Animal Exercise Ball",
-    "category": " Pet Supplies",
-    "price": "228.49",
-    "stock_quantity": 55,
-    "supplier": "Arroyo and Sons",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-62251",
-    "product_name": "Cozy Faux Fur Throw Blanket",
-    "category": " Furniture and Home Decor",
-    "price": "553.27",
-    "stock_quantity": 43,
-    "supplier": "Nash LLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-18313",
-    "product_name": "LEGO City Monster Truck Building Kit",
-    "category": "Toys and Games",
-    "price": "149.08",
-    "stock_quantity": 91,
-    "supplier": "Armstrong, Armstrong and Armstrong",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-40939",
-    "product_name": "Jenga Classic Game",
-    "category": "Toys and Games",
-    "price": "277.72",
-    "stock_quantity": 3,
-    "supplier": "Espinoza PLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-87939",
-    "product_name": "Bird Cage Door Lock",
-    "category": " Pet Supplies",
-    "price": "210.09",
-    "stock_quantity": 100,
-    "supplier": "Haynes and Sons",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-08127",
-    "product_name": "Hair Thickening Shampoo",
-    "category": "Health and Beauty",
-    "price": "19.79",
-    "stock_quantity": 73,
-    "supplier": "Pham-Pham",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-94568",
-    "product_name": "Trench Coat",
-    "category": "Apparel and Fashion",
-    "price": "642.44",
-    "stock_quantity": 18,
-    "supplier": "Burns, Burns and Burns",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-66446",
-    "product_name": "Melissa & Doug Let's Play House! Grocery Cans Play Food Set",
-    "category": "Toys and Games",
-    "price": "679.87",
-    "stock_quantity": 20,
-    "supplier": "Norman, Norman and Norman",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-78505",
-    "product_name": "Cat Scratching Pad",
-    "category": " Pet Supplies",
-    "price": "770.58",
-    "stock_quantity": 52,
-    "supplier": "Stephens Ltd",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-03243",
-    "product_name": "Moisturizing Cream",
-    "category": "Health and Beauty",
-    "price": "959.12",
-    "stock_quantity": 17,
-    "supplier": "Cain-Cain",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-10716",
-    "product_name": "Correction Tape",
-    "category": "Office Supplies",
-    "price": "50.83",
-    "stock_quantity": 53,
-    "supplier": "Swanson and Sons",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-59196",
-    "product_name": "Vintage Wooden Chest Coffee Table",
-    "category": " Furniture and Home Decor",
-    "price": "621.71",
-    "stock_quantity": 1,
-    "supplier": "Li-Li",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-84399",
-    "product_name": "Bird Food",
-    "category": " Pet Supplies",
-    "price": "199.74",
-    "stock_quantity": 84,
-    "supplier": "Burns Inc",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-19943",
-    "product_name": "Electric Tea Kettle",
-    "category": " Kitchen Appliances",
-    "price": "885.04",
-    "stock_quantity": 29,
-    "supplier": "Ross LLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-29624",
-    "product_name": "AmazonBasics High-Density Round Foam Roller",
-    "category": " Sports and Outdoor Equipment",
-    "price": "151.72",
-    "stock_quantity": 34,
-    "supplier": "Day LLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-74749",
-    "product_name": "Desktop Bookshelf",
-    "category": "Office Supplies",
-    "price": "271.09",
-    "stock_quantity": 61,
-    "supplier": "Zabala, Zabala and Zabala",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-80553",
-    "product_name": "G4Free Lightweight Packable Backpack",
-    "category": " Sports and Outdoor Equipment",
-    "price": "383.04",
-    "stock_quantity": 68,
-    "supplier": "Mclaughlin Group",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-26319",
-    "product_name": "Portable Bluetooth Speaker",
-    "category": "Electronics",
-    "price": "712.01",
-    "stock_quantity": 1,
-    "supplier": "Graham LLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-56595",
-    "product_name": "Midi Pencil Skirt",
-    "category": "Apparel and Fashion",
-    "price": "519.33",
-    "stock_quantity": 42,
-    "supplier": "Crawford, Crawford and Crawford",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-63299",
-    "product_name": "Where the Sidewalk Ends by Shel Silverstein",
-    "category": "Books and Media",
-    "price": "300.53",
-    "stock_quantity": 54,
-    "supplier": "Mckinney, Mckinney and Mckinney",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-71069",
-    "product_name": "Wireless Gaming Mouse",
-    "category": "Electronics",
-    "price": "64.79",
-    "stock_quantity": 40,
-    "supplier": "Bishop, Bishop and Bishop",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-60210",
-    "product_name": "Food Chopper",
-    "category": " Kitchen Appliances",
-    "price": "38.94",
-    "stock_quantity": 24,
-    "supplier": "Conner Group",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-56982",
-    "product_name": "Immersion Blender",
-    "category": " Kitchen Appliances",
-    "price": "999.16",
-    "stock_quantity": 10,
-    "supplier": "Barker-Barker",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-58231",
-    "product_name": "Flare Jeans",
-    "category": "Apparel and Fashion",
-    "price": "391.35",
-    "stock_quantity": 4,
-    "supplier": "Flores PLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-98401",
-    "product_name": "Hydrating Face Mask",
-    "category": "Health and Beauty",
-    "price": "132.95",
-    "stock_quantity": 39,
-    "supplier": "Moran, Moran and Moran",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-47379",
-    "product_name": "Rustic Wood Console Table",
-    "category": " Furniture and Home Decor",
-    "price": "119.72",
-    "stock_quantity": 98,
-    "supplier": "Ignacio and Sons",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-85667",
-    "product_name": "Tablet",
-    "category": "Electronics",
-    "price": "779.82",
-    "stock_quantity": 38,
-    "supplier": "Logan-Logan",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-65370",
-    "product_name": "Juicer",
-    "category": " Kitchen Appliances",
-    "price": "502.69",
-    "stock_quantity": 5,
-    "supplier": "Velasquez, Velasquez and Velasquez",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-85892",
-    "product_name": "Living Room Sofa",
-    "category": " Furniture and Home Decor",
-    "price": "448.89",
-    "stock_quantity": 23,
-    "supplier": "Richard PLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-97457",
-    "product_name": "Smart Lock",
-    "category": "Electronics",
-    "price": "396.32",
-    "stock_quantity": 94,
-    "supplier": "Anderson-Anderson",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-56773",
-    "product_name": "Dog Poop Bags",
-    "category": " Pet Supplies",
-    "price": "453.15",
-    "stock_quantity": 49,
-    "supplier": "Short, Short and Short",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-74497",
-    "product_name": "Eye Cream",
-    "category": "Health and Beauty",
-    "price": "316.64",
+    "price": "979.09",
     "stock_quantity": 48,
-    "supplier": "Calleja Group",
-    "created_at": "2025-11-30T16:15:09"
+    "supplier": "Doyle, Doyle and Doyle",
+    "created_at": "2025-11-30T16:28:10"
   },
   {
-    "product_id": "PROD-22433",
-    "product_name": "The Divine Comedy by Dante Alighieri",
-    "category": "Books and Media",
-    "price": "946.82",
-    "stock_quantity": 68,
-    "supplier": "Alvarez, Alvarez and Alvarez",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-68391",
-    "product_name": "Zippo Refillable Hand Warmers",
-    "category": " Sports and Outdoor Equipment",
-    "price": "903.78",
-    "stock_quantity": 60,
-    "supplier": "Massey-Massey",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-46074",
-    "product_name": "AmazonBasics High-Density Round Foam Roller",
-    "category": " Sports and Outdoor Equipment",
-    "price": "50.09",
-    "stock_quantity": 70,
-    "supplier": "Ward Ltd",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-77796",
-    "product_name": "Smart Speaker",
-    "category": "Electronics",
-    "price": "270.99",
-    "stock_quantity": 54,
-    "supplier": "Diaz, Diaz and Diaz",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-31783",
-    "product_name": "Eyelash Curler",
-    "category": "Health and Beauty",
-    "price": "87.31",
-    "stock_quantity": 7,
-    "supplier": "Burke PLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-36908",
-    "product_name": "Cozy Faux Fur Throw Blanket",
+    "product_id": "PROD-95948",
+    "product_name": "Mid-Century Modern Lounge Chair",
     "category": " Furniture and Home Decor",
-    "price": "12.87",
-    "stock_quantity": 71,
-    "supplier": "Terry, Terry and Terry",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-12019",
-    "product_name": "Electric Kebab Maker",
-    "category": " Kitchen Appliances",
-    "price": "884.85",
-    "stock_quantity": 13,
-    "supplier": "Wade-Wade",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-81797",
-    "product_name": "VR Headset",
-    "category": "Electronics",
-    "price": "719.94",
-    "stock_quantity": 6,
-    "supplier": "Barron PLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-46733",
-    "product_name": "Hand Cream",
-    "category": "Health and Beauty",
-    "price": "688.67",
-    "stock_quantity": 1,
-    "supplier": "Rhodes PLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-18607",
-    "product_name": "Sleek Metal Bar Stools",
-    "category": " Furniture and Home Decor",
-    "price": "763.60",
-    "stock_quantity": 23,
-    "supplier": "Lowe-Lowe",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-04635",
-    "product_name": "Facial Roller",
-    "category": "Health and Beauty",
-    "price": "784.99",
-    "stock_quantity": 94,
-    "supplier": "Fischer Ltd",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-65496",
-    "product_name": "Elegant Crystal Table Centerpiece",
-    "category": " Furniture and Home Decor",
-    "price": "593.56",
-    "stock_quantity": 30,
-    "supplier": "Shelton, Shelton and Shelton",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-17838",
-    "product_name": "Coleman Sundome Tent",
-    "category": " Sports and Outdoor Equipment",
-    "price": "310.33",
-    "stock_quantity": 60,
-    "supplier": "Quinn-Quinn",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-65390",
-    "product_name": "Body Spray",
-    "category": "Health and Beauty",
-    "price": "715.04",
-    "stock_quantity": 38,
-    "supplier": "San Juan, San Juan and San Juan",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-04736",
-    "product_name": "Foot Scrub",
-    "category": "Health and Beauty",
-    "price": "439.17",
-    "stock_quantity": 40,
-    "supplier": "Umali, Umali and Umali",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-19409",
-    "product_name": "Faux Fur Vest",
-    "category": "Apparel and Fashion",
-    "price": "356.92",
-    "stock_quantity": 15,
-    "supplier": "Adkins, Adkins and Adkins",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-83291",
-    "product_name": "LEGO Star Wars Millennium Falcon Building Kit",
-    "category": "Toys and Games",
-    "price": "113.67",
+    "price": "457.11",
     "stock_quantity": 69,
-    "supplier": "Diaz Ltd",
-    "created_at": "2025-11-30T16:15:09"
+    "supplier": "Morrow-Morrow",
+    "created_at": "2025-11-30T16:28:10"
   },
   {
-    "product_id": "PROD-52293",
+    "product_id": "PROD-93857",
+    "product_name": "Desk Cable Management Box",
+    "category": "Office Supplies",
+    "price": "934.66",
+    "stock_quantity": 88,
+    "supplier": "Newman, Newman and Newman",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-39004",
+    "product_name": "Paper Clips",
+    "category": "Office Supplies",
+    "price": "146.87",
+    "stock_quantity": 55,
+    "supplier": "Hamilton and Sons",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-32412",
+    "product_name": "Bohemian Pouf Ottoman",
+    "category": " Furniture and Home Decor",
+    "price": "890.89",
+    "stock_quantity": 25,
+    "supplier": "Pangilinan, Pangilinan and Pangilinan",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-37954",
     "product_name": "Foaming Hand Soap",
     "category": "Health and Beauty",
-    "price": "85.91",
-    "stock_quantity": 23,
-    "supplier": "Peters-Peters",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-25002",
-    "product_name": "VTech Drop & Go Dump Truck",
-    "category": "Toys and Games",
-    "price": "757.42",
-    "stock_quantity": 43,
-    "supplier": "Mcgee Group",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-38970",
-    "product_name": "Cat Carrier",
-    "category": " Pet Supplies",
-    "price": "965.50",
-    "stock_quantity": 85,
-    "supplier": "Hawkins, Hawkins and Hawkins",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-09728",
-    "product_name": "Ruffle Sleeve Blouse",
-    "category": "Apparel and Fashion",
-    "price": "260.25",
-    "stock_quantity": 74,
-    "supplier": "Willis, Willis and Willis",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-99025",
-    "product_name": "Dog Toothbrush and Toothpaste Set",
-    "category": " Pet Supplies",
-    "price": "186.41",
-    "stock_quantity": 91,
-    "supplier": "De Castro and Sons",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-10590",
-    "product_name": "Dry Body Brush",
-    "category": "Health and Beauty",
-    "price": "747.62",
-    "stock_quantity": 41,
-    "supplier": "Lopez, Lopez and Lopez",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-82840",
-    "product_name": "Wireless Mouse",
-    "category": "Electronics",
-    "price": "482.26",
-    "stock_quantity": 19,
-    "supplier": "Chapman LLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-53431",
-    "product_name": "Wrap Dress",
-    "category": "Apparel and Fashion",
-    "price": "738.43",
-    "stock_quantity": 28,
-    "supplier": "Cruz, Cruz and Cruz",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-81988",
-    "product_name": "TRX All In One Home Gym Bundle",
-    "category": " Sports and Outdoor Equipment",
-    "price": "52.06",
-    "stock_quantity": 3,
-    "supplier": "Sanders-Sanders",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-22402",
-    "product_name": "Electric Food Slicer",
-    "category": " Kitchen Appliances",
-    "price": "870.04",
-    "stock_quantity": 85,
-    "supplier": "Dawson LLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-88431",
-    "product_name": "Food Dehydrator",
-    "category": " Kitchen Appliances",
-    "price": "760.77",
-    "stock_quantity": 66,
-    "supplier": "Hayes LLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-33174",
-    "product_name": "Electric Tea Kettle",
-    "category": " Kitchen Appliances",
-    "price": "55.12",
+    "price": "807.40",
     "stock_quantity": 17,
-    "supplier": "Christian LLC",
-    "created_at": "2025-11-30T16:15:09"
+    "supplier": "Chan and Sons",
+    "created_at": "2025-11-30T16:28:10"
   },
   {
-    "product_id": "PROD-32802",
-    "product_name": "Wireless Security Camera",
-    "category": "Electronics",
-    "price": "720.95",
-    "stock_quantity": 76,
-    "supplier": "Schneider and Sons",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-31053",
-    "product_name": "Small Animal Cage",
-    "category": " Pet Supplies",
-    "price": "478.06",
-    "stock_quantity": 65,
-    "supplier": "Simmons-Simmons",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-04768",
-    "product_name": "Eye Gel Patches",
-    "category": "Health and Beauty",
-    "price": "104.36",
-    "stock_quantity": 90,
-    "supplier": "Calderon, Calderon and Calderon",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-43185",
-    "product_name": "Flare Jeans",
-    "category": "Apparel and Fashion",
-    "price": "379.47",
-    "stock_quantity": 22,
-    "supplier": "Heath and Sons",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-61529",
-    "product_name": "Electric Crepe Maker",
-    "category": " Kitchen Appliances",
-    "price": "935.21",
-    "stock_quantity": 14,
-    "supplier": "Drake, Drake and Drake",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-07577",
-    "product_name": "Desk Clock with Calendar",
+    "product_id": "PROD-96603",
+    "product_name": "Desk Name Plate",
     "category": "Office Supplies",
-    "price": "787.29",
-    "stock_quantity": 36,
-    "supplier": "Dixon, Dixon and Dixon",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-57963",
-    "product_name": "Fisher-Price Laugh & Learn Smart Stages Sis",
-    "category": "Toys and Games",
-    "price": "878.37",
-    "stock_quantity": 50,
-    "supplier": "Wall-Wall",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-87209",
-    "product_name": "Air Fryer",
-    "category": " Kitchen Appliances",
-    "price": "434.66",
-    "stock_quantity": 61,
-    "supplier": "Mckenzie, Mckenzie and Mckenzie",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-23609",
-    "product_name": "Faux Suede Jacket",
-    "category": "Apparel and Fashion",
-    "price": "68.71",
-    "stock_quantity": 47,
-    "supplier": "Osborne, Osborne and Osborne",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-92333",
-    "product_name": "Wireless Gaming Headset",
-    "category": "Electronics",
-    "price": "877.18",
-    "stock_quantity": 53,
-    "supplier": "Wu PLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-39500",
-    "product_name": "Electric Donut Maker",
-    "category": " Kitchen Appliances",
-    "price": "836.48",
-    "stock_quantity": 49,
-    "supplier": "Colon, Colon and Colon",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-28514",
-    "product_name": "Gaiam Essentials Yoga Block",
-    "category": " Sports and Outdoor Equipment",
-    "price": "279.39",
-    "stock_quantity": 99,
-    "supplier": "Chandler-Chandler",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-65747",
-    "product_name": "Crayola Scribble Scrubbie Pets",
-    "category": "Toys and Games",
-    "price": "971.87",
-    "stock_quantity": 55,
-    "supplier": "Johnston and Sons",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-48495",
-    "product_name": "Small Animal Tunnel System",
-    "category": " Pet Supplies",
-    "price": "489.24",
-    "stock_quantity": 24,
-    "supplier": "Gonzales, Gonzales and Gonzales",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-66125",
-    "product_name": "Wuthering Heights by Emily Bront\u00eb",
-    "category": "Books and Media",
-    "price": "574.90",
-    "stock_quantity": 17,
-    "supplier": "Bowman LLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-98317",
-    "product_name": "Dog Training Pads",
-    "category": " Pet Supplies",
-    "price": "440.51",
-    "stock_quantity": 28,
-    "supplier": "Horton-Horton",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-76640",
-    "product_name": "Cropped Cable Knit Sweater",
-    "category": "Apparel and Fashion",
-    "price": "494.94",
-    "stock_quantity": 30,
-    "supplier": "Wells-Wells",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-49517",
-    "product_name": "Electric Tortilla Warmer",
-    "category": " Kitchen Appliances",
-    "price": "986.45",
-    "stock_quantity": 58,
-    "supplier": "Ferguson, Ferguson and Ferguson",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-32043",
-    "product_name": "Jogger Pants",
-    "category": "Apparel and Fashion",
-    "price": "151.84",
-    "stock_quantity": 71,
-    "supplier": "Owens Group",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-01947",
-    "product_name": "Silk Pillowcase",
-    "category": "Health and Beauty",
-    "price": "97.51",
-    "stock_quantity": 26,
-    "supplier": "Villa, Villa and Villa",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-14266",
-    "product_name": "Makeup Remover",
-    "category": "Health and Beauty",
-    "price": "99.48",
-    "stock_quantity": 66,
-    "supplier": "Chapman-Chapman",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-42107",
-    "product_name": "Industrial Pipe Toilet Paper Holder",
-    "category": " Furniture and Home Decor",
-    "price": "402.48",
-    "stock_quantity": 71,
-    "supplier": "Santiago Ltd",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-09123",
-    "product_name": "The Art of War by Sun Tzu",
-    "category": "Books and Media",
-    "price": "489.28",
-    "stock_quantity": 58,
-    "supplier": "Miller PLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-15742",
-    "product_name": "Ballpoint Pens",
-    "category": "Office Supplies",
-    "price": "808.71",
-    "stock_quantity": 83,
-    "supplier": "Oliver Ltd",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-76994",
-    "product_name": "Modern Glass Top Dining Table",
-    "category": " Furniture and Home Decor",
-    "price": "673.18",
-    "stock_quantity": 69,
-    "supplier": "Harmon Inc",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-02829",
-    "product_name": "UNO Card Game",
-    "category": "Toys and Games",
-    "price": "452.58",
-    "stock_quantity": 14,
-    "supplier": "Lyons-Lyons",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-93051",
-    "product_name": "Fish Tank Vacuum",
-    "category": " Pet Supplies",
-    "price": "882.96",
-    "stock_quantity": 71,
-    "supplier": "Cruz-Cruz",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-48473",
-    "product_name": "Wireless Keyboard",
-    "category": "Electronics",
-    "price": "358.52",
-    "stock_quantity": 22,
-    "supplier": "Garrison-Garrison",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-22433",
-    "product_name": "Bird Cage Cover",
-    "category": " Pet Supplies",
-    "price": "342.31",
-    "stock_quantity": 25,
-    "supplier": "Tumaob and Sons",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-97242",
-    "product_name": "The Brothers Karamazov by Fyodor Dostoevsky",
-    "category": "Books and Media",
-    "price": "969.69",
-    "stock_quantity": 94,
-    "supplier": "Hernandez, Hernandez and Hernandez",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-15650",
-    "product_name": "Reusable Makeup Remover Pads",
-    "category": "Health and Beauty",
-    "price": "833.81",
-    "stock_quantity": 38,
-    "supplier": "Barrera, Barrera and Barrera",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-91218",
-    "product_name": "Mattel Games Apples to Apples Junior",
-    "category": "Toys and Games",
-    "price": "744.68",
-    "stock_quantity": 2,
-    "supplier": "Farmer, Farmer and Farmer",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-82589",
-    "product_name": "Rustic Floating Shelves",
-    "category": " Furniture and Home Decor",
-    "price": "19.69",
-    "stock_quantity": 43,
-    "supplier": "Kennedy PLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-60375",
-    "product_name": "Desk Chair Back Support",
-    "category": "Office Supplies",
-    "price": "702.58",
-    "stock_quantity": 85,
-    "supplier": "Carlson, Carlson and Carlson",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-76993",
-    "product_name": "Hamster Cage",
-    "category": " Pet Supplies",
-    "price": "469.57",
-    "stock_quantity": 98,
-    "supplier": "Mallari, Mallari and Mallari",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-32478",
-    "product_name": "CAP Barbell Coated Hex Dumbbell Weights",
-    "category": " Sports and Outdoor Equipment",
-    "price": "793.33",
+    "price": "901.46",
     "stock_quantity": 96,
-    "supplier": "Ibarra and Sons",
-    "created_at": "2025-11-30T16:15:09"
+    "supplier": "Le-Le",
+    "created_at": "2025-11-30T16:28:10"
   },
   {
-    "product_id": "PROD-62337",
-    "product_name": "Spalding NBA Street Phantom Outdoor Basketball",
-    "category": " Sports and Outdoor Equipment",
-    "price": "74.76",
-    "stock_quantity": 41,
-    "supplier": "Mcdaniel, Mcdaniel and Mcdaniel",
-    "created_at": "2025-11-30T16:15:09"
+    "product_id": "PROD-44799",
+    "product_name": "Small Animal Bedding",
+    "category": " Pet Supplies",
+    "price": "16.46",
+    "stock_quantity": 52,
+    "supplier": "Roberts-Roberts",
+    "created_at": "2025-11-30T16:28:10"
   },
   {
-    "product_id": "PROD-39635",
-    "product_name": "Spalding NBA Replica Game Ball",
-    "category": " Sports and Outdoor Equipment",
-    "price": "39.91",
-    "stock_quantity": 50,
-    "supplier": "Vega, Vega and Vega",
-    "created_at": "2025-11-30T16:15:09"
+    "product_id": "PROD-98485",
+    "product_name": "Bird Bath",
+    "category": " Pet Supplies",
+    "price": "234.20",
+    "stock_quantity": 18,
+    "supplier": "Arce, Arce and Arce",
+    "created_at": "2025-11-30T16:28:10"
   },
   {
-    "product_id": "PROD-27729",
-    "product_name": "Distressed Skinny Jeans",
-    "category": "Apparel and Fashion",
-    "price": "562.84",
-    "stock_quantity": 85,
-    "supplier": "Sharp, Sharp and Sharp",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-53431",
-    "product_name": "Pleated Maxi Dress",
-    "category": "Apparel and Fashion",
-    "price": "459.53",
-    "stock_quantity": 3,
-    "supplier": "Ramsey and Sons",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-79770",
-    "product_name": "Art Deco Floor Mirror",
-    "category": " Furniture and Home Decor",
-    "price": "504.13",
-    "stock_quantity": 65,
-    "supplier": "Paul PLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-48318",
-    "product_name": "Lip Mask",
+    "product_id": "PROD-61719",
+    "product_name": "Hand Exfoliant",
     "category": "Health and Beauty",
-    "price": "517.85",
-    "stock_quantity": 48,
-    "supplier": "Espinoza, Espinoza and Espinoza",
-    "created_at": "2025-11-30T16:15:09"
+    "price": "211.54",
+    "stock_quantity": 2,
+    "supplier": "Gray PLC",
+    "created_at": "2025-11-30T16:28:10"
   },
   {
-    "product_id": "PROD-23128",
-    "product_name": "Elegant Console Table",
+    "product_id": "PROD-83798",
+    "product_name": "Electric Meat Grinder",
+    "category": " Kitchen Appliances",
+    "price": "520.80",
+    "stock_quantity": 97,
+    "supplier": "Brewer-Brewer",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-24812",
+    "product_name": "The Road by Cormac McCarthy",
+    "category": "Books and Media",
+    "price": "228.58",
+    "stock_quantity": 55,
+    "supplier": "Chapman-Chapman",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-97541",
+    "product_name": "Industrial Pipe Shelving Unit",
     "category": " Furniture and Home Decor",
-    "price": "603.98",
-    "stock_quantity": 80,
-    "supplier": "Little-Little",
-    "created_at": "2025-11-30T16:15:09"
+    "price": "359.45",
+    "stock_quantity": 43,
+    "supplier": "Bruce, Bruce and Bruce",
+    "created_at": "2025-11-30T16:28:10"
   },
   {
-    "product_id": "PROD-50286",
-    "product_name": "Brave New World by Aldous Huxley",
-    "category": "Books and Media",
-    "price": "205.55",
-    "stock_quantity": 28,
-    "supplier": "Burton and Sons",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-44149",
-    "product_name": "Coleman 8-Person Tent for Camping",
-    "category": " Sports and Outdoor Equipment",
-    "price": "80.90",
-    "stock_quantity": 91,
-    "supplier": "Cox PLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-15644",
-    "product_name": "Harry Potter and the Philosopher's Stone by J.K. Rowling",
-    "category": "Books and Media",
-    "price": "754.33",
-    "stock_quantity": 35,
-    "supplier": "Aguirre and Sons",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-20668",
-    "product_name": "Small Animal Hay Feeder",
-    "category": " Pet Supplies",
-    "price": "899.63",
-    "stock_quantity": 44,
-    "supplier": "Grant, Grant and Grant",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-38393",
-    "product_name": "Cat Litter Box",
-    "category": " Pet Supplies",
-    "price": "313.04",
-    "stock_quantity": 31,
-    "supplier": "Mack, Mack and Mack",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-47748",
-    "product_name": "Kershaw Cryo Pocket Knife",
-    "category": " Sports and Outdoor Equipment",
-    "price": "972.89",
-    "stock_quantity": 31,
-    "supplier": "Moss-Moss",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-86763",
-    "product_name": "Dry Erase Markers",
-    "category": "Office Supplies",
-    "price": "538.69",
-    "stock_quantity": 10,
-    "supplier": "Morrison, Morrison and Morrison",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-38563",
+    "product_id": "PROD-69122",
     "product_name": "Fitness Smartwatch",
     "category": "Electronics",
-    "price": "811.91",
-    "stock_quantity": 67,
-    "supplier": "Baldwin, Baldwin and Baldwin",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-93080",
-    "product_name": "VTech Drop & Go Dump Truck",
-    "category": "Toys and Games",
-    "price": "96.22",
-    "stock_quantity": 90,
-    "supplier": "Li-Li",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-86309",
-    "product_name": "Shampoo",
-    "category": "Health and Beauty",
-    "price": "956.70",
-    "stock_quantity": 90,
-    "supplier": "Perez-Perez",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-08472",
-    "product_name": "Knee Brace Compression Sleeve with Strap",
-    "category": " Sports and Outdoor Equipment",
-    "price": "624.29",
-    "stock_quantity": 6,
-    "supplier": "Sherman-Sherman",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-88551",
-    "product_name": "Bohemian Style Floor Lamp",
-    "category": " Furniture and Home Decor",
-    "price": "349.82",
-    "stock_quantity": 57,
-    "supplier": "Figueras and Sons",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-13060",
-    "product_name": "Vitamin C Serum",
-    "category": "Health and Beauty",
-    "price": "144.26",
+    "price": "123.45",
     "stock_quantity": 36,
-    "supplier": "Hopkins Group",
-    "created_at": "2025-11-30T16:15:09"
+    "supplier": "Aquino LLC",
+    "created_at": "2025-11-30T16:28:10"
   },
   {
-    "product_id": "PROD-11118",
-    "product_name": "The Complete Sherlock Holmes by Arthur Conan Doyle",
-    "category": "Books and Media",
-    "price": "781.06",
-    "stock_quantity": 83,
-    "supplier": "Sanchez Group",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-28386",
-    "product_name": "Electric Kettle",
+    "product_id": "PROD-49252",
+    "product_name": "Electric Griddle",
     "category": " Kitchen Appliances",
-    "price": "49.18",
-    "stock_quantity": 78,
-    "supplier": "George-George",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-18394",
-    "product_name": "Electric Omelette Maker",
-    "category": " Kitchen Appliances",
-    "price": "437.65",
-    "stock_quantity": 31,
-    "supplier": "Xu-Xu",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-61242",
-    "product_name": "Rawlings Official League Recreational Baseballs",
-    "category": " Sports and Outdoor Equipment",
-    "price": "953.67",
-    "stock_quantity": 55,
-    "supplier": "Morris-Morris",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-07351",
-    "product_name": "Rabbit Hutch",
-    "category": " Pet Supplies",
-    "price": "339.88",
-    "stock_quantity": 3,
-    "supplier": "Ramirez-Ramirez",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-81900",
-    "product_name": "Envelopes",
-    "category": "Office Supplies",
-    "price": "651.77",
+    "price": "29.14",
     "stock_quantity": 93,
-    "supplier": "Drake, Drake and Drake",
-    "created_at": "2025-11-30T16:15:09"
+    "supplier": "Rios-Rios",
+    "created_at": "2025-11-30T16:28:10"
   },
   {
-    "product_id": "PROD-61258",
-    "product_name": "Wilson NFL MVP Football",
-    "category": " Sports and Outdoor Equipment",
-    "price": "744.85",
-    "stock_quantity": 81,
-    "supplier": "Mason, Mason and Mason",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-94190",
-    "product_name": "Desk Drawer File Organizer",
-    "category": "Office Supplies",
-    "price": "356.66",
-    "stock_quantity": 26,
-    "supplier": "York-York",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-36387",
-    "product_name": "Fitbit Charge 4 Fitness and Activity Tracker",
-    "category": " Sports and Outdoor Equipment",
-    "price": "814.58",
-    "stock_quantity": 52,
-    "supplier": "Javier-Javier",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-55397",
-    "product_name": "AmazonBasics Medicine Ball",
-    "category": " Sports and Outdoor Equipment",
-    "price": "198.67",
-    "stock_quantity": 83,
-    "supplier": "Austin, Austin and Austin",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-97235",
-    "product_name": "Electric Popcorn Maker",
+    "product_id": "PROD-03645",
+    "product_name": "Electric Food Steamer",
     "category": " Kitchen Appliances",
-    "price": "755.11",
-    "stock_quantity": 42,
-    "supplier": "Hill-Hill",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-85484",
-    "product_name": "Melissa & Doug Deluxe Standing Art Easel",
-    "category": "Toys and Games",
-    "price": "752.56",
-    "stock_quantity": 4,
-    "supplier": "Soto, Soto and Soto",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-47071",
-    "product_name": "Small Animal Playpen",
-    "category": " Pet Supplies",
-    "price": "818.30",
-    "stock_quantity": 29,
-    "supplier": "Dennis, Dennis and Dennis",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-73809",
-    "product_name": "Maglite LED 3-Cell D Flashlight",
-    "category": " Sports and Outdoor Equipment",
-    "price": "666.77",
-    "stock_quantity": 1,
-    "supplier": "Woods Ltd",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-35966",
-    "product_name": "Small Animal Hay Feeder",
-    "category": " Pet Supplies",
-    "price": "540.36",
-    "stock_quantity": 26,
-    "supplier": "Brock-Brock",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-51986",
-    "product_name": "Body Butter",
-    "category": "Health and Beauty",
-    "price": "218.18",
-    "stock_quantity": 64,
-    "supplier": "Padilla PLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-89864",
-    "product_name": "The Divine Comedy by Dante Alighieri",
-    "category": "Books and Media",
-    "price": "251.84",
-    "stock_quantity": 58,
-    "supplier": "Co PLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-24360",
-    "product_name": "Rabbit Hay Feeder",
-    "category": " Pet Supplies",
-    "price": "452.80",
-    "stock_quantity": 56,
-    "supplier": "Herrera-Herrera",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-89856",
-    "product_name": "Food Dehydrator",
-    "category": " Kitchen Appliances",
-    "price": "358.74",
-    "stock_quantity": 71,
-    "supplier": "Gardner, Gardner and Gardner",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-77008",
-    "product_name": "Small Animal Exercise Ball",
-    "category": " Pet Supplies",
-    "price": "494.77",
-    "stock_quantity": 0,
-    "supplier": "Peterson and Sons",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-48941",
-    "product_name": "Cat Tree Tower",
-    "category": " Pet Supplies",
-    "price": "613.26",
-    "stock_quantity": 99,
-    "supplier": "Arroyo-Arroyo",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-81367",
-    "product_name": "Air Fryer",
-    "category": " Kitchen Appliances",
-    "price": "172.51",
-    "stock_quantity": 43,
-    "supplier": "Russell LLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-03515",
-    "product_name": "Hasbro Gaming Guess Who? Classic Game",
-    "category": "Toys and Games",
-    "price": "435.76",
-    "stock_quantity": 40,
-    "supplier": "May PLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-28360",
-    "product_name": "Hamster Wheel",
-    "category": " Pet Supplies",
-    "price": "106.97",
-    "stock_quantity": 94,
-    "supplier": "Baleros, Baleros and Baleros",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-05504",
-    "product_name": "Facial Mask",
-    "category": "Health and Beauty",
-    "price": "27.82",
+    "price": "595.75",
     "stock_quantity": 62,
-    "supplier": "Hodge, Hodge and Hodge",
-    "created_at": "2025-11-30T16:15:09"
+    "supplier": "Stevens-Stevens",
+    "created_at": "2025-11-30T16:28:10"
   },
   {
-    "product_id": "PROD-36745",
-    "product_name": "Velvet Upholstered Accent Chair",
+    "product_id": "PROD-24675",
+    "product_name": "Bohemian Macrame Wall Hanging",
     "category": " Furniture and Home Decor",
-    "price": "51.29",
-    "stock_quantity": 60,
-    "supplier": "Villarreal Inc",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-25835",
-    "product_name": "Fitbit Charge 4 Fitness and Activity Tracker",
-    "category": " Sports and Outdoor Equipment",
-    "price": "430.97",
-    "stock_quantity": 5,
-    "supplier": "Vergara, Vergara and Vergara",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-09756",
-    "product_name": "Rice Cooker",
-    "category": " Kitchen Appliances",
-    "price": "477.04",
-    "stock_quantity": 80,
-    "supplier": "Weaver and Sons",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-97895",
-    "product_name": "Makeup Remover",
-    "category": "Health and Beauty",
-    "price": "453.50",
-    "stock_quantity": 29,
-    "supplier": "Burke-Burke",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-64980",
-    "product_name": "Nail Growth Oil",
-    "category": "Health and Beauty",
-    "price": "680.53",
-    "stock_quantity": 37,
-    "supplier": "Watts-Watts",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-71147",
-    "product_name": "Rustic Wooden Bedside Table",
-    "category": " Furniture and Home Decor",
-    "price": "877.11",
-    "stock_quantity": 28,
-    "supplier": "Dillon-Dillon",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-12038",
-    "product_name": "Bird Cage Door Lock",
-    "category": " Pet Supplies",
-    "price": "122.15",
-    "stock_quantity": 61,
-    "supplier": "Andrews Ltd",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-46466",
-    "product_name": "Fish Tank Filter",
-    "category": " Pet Supplies",
-    "price": "641.14",
-    "stock_quantity": 3,
-    "supplier": "Vincent, Vincent and Vincent",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-01904",
-    "product_name": "Face Oil",
-    "category": "Health and Beauty",
-    "price": "81.99",
+    "price": "379.38",
     "stock_quantity": 70,
-    "supplier": "Fernandez PLC",
-    "created_at": "2025-11-30T16:15:09"
+    "supplier": "Parks-Parks",
+    "created_at": "2025-11-30T16:28:10"
   },
   {
-    "product_id": "PROD-40293",
-    "product_name": "Contemporary Glass Coffee Table",
+    "product_id": "PROD-13467",
+    "product_name": "Scandinavian Style Armchair",
     "category": " Furniture and Home Decor",
-    "price": "862.86",
-    "stock_quantity": 59,
-    "supplier": "Patton-Patton",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-41254",
-    "product_name": "Rice Cooker and Steamer",
-    "category": " Kitchen Appliances",
-    "price": "940.20",
-    "stock_quantity": 27,
-    "supplier": "Zhou Inc",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-40779",
-    "product_name": "Coastal Style Bed Frame",
-    "category": " Furniture and Home Decor",
-    "price": "796.11",
-    "stock_quantity": 74,
-    "supplier": "May, May and May",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-11302",
-    "product_name": "Gaming Console",
-    "category": "Electronics",
-    "price": "160.19",
-    "stock_quantity": 64,
-    "supplier": "Oneal-Oneal",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-66599",
-    "product_name": "Play-Doh Wheels Crane and Forklift Construction Toys",
-    "category": "Toys and Games",
-    "price": "753.03",
-    "stock_quantity": 48,
-    "supplier": "Lucas Ltd",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-55119",
-    "product_name": "Tess of the d'Urbervilles by Thomas Hardy",
-    "category": "Books and Media",
-    "price": "493.90",
-    "stock_quantity": 71,
-    "supplier": "Lazaro-Lazaro",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-56249",
-    "product_name": "The Girl with the Dragon Tattoo by Stieg Larsson",
-    "category": "Books and Media",
-    "price": "670.47",
-    "stock_quantity": 92,
-    "supplier": "Delgado-Delgado",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-91990",
-    "product_name": "A-Line Skirt",
-    "category": "Apparel and Fashion",
-    "price": "76.43",
-    "stock_quantity": 45,
-    "supplier": "Rivera Ltd",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-53360",
-    "product_name": "Cuticle Cream",
-    "category": "Health and Beauty",
-    "price": "722.86",
-    "stock_quantity": 34,
-    "supplier": "Lamb, Lamb and Lamb",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-26495",
-    "product_name": "The Catcher in the Rye by J.D. Salinger",
-    "category": "Books and Media",
-    "price": "571.27",
-    "stock_quantity": 85,
-    "supplier": "Lawrence-Lawrence",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-61997",
-    "product_name": "Sunny Health & Fitness Magnetic Rowing Machine",
-    "category": " Sports and Outdoor Equipment",
-    "price": "798.69",
-    "stock_quantity": 29,
-    "supplier": "Miles, Miles and Miles",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-03505",
-    "product_name": "LEGO Disney Frozen II Elsa's Jewelry Box Creation Building Kit",
-    "category": "Toys and Games",
-    "price": "557.82",
-    "stock_quantity": 43,
-    "supplier": "Lazaro-Lazaro",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-19493",
-    "product_name": "Small Animal Hideout",
-    "category": " Pet Supplies",
-    "price": "281.35",
-    "stock_quantity": 77,
-    "supplier": "Dela Cruz, Dela Cruz and Dela Cruz",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-56602",
-    "product_name": "Dog Food",
-    "category": " Pet Supplies",
-    "price": "242.99",
-    "stock_quantity": 76,
-    "supplier": "Frazier, Frazier and Frazier",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-74861",
-    "product_name": "Acne Treatment",
-    "category": "Health and Beauty",
-    "price": "356.19",
-    "stock_quantity": 74,
-    "supplier": "Tapia-Tapia",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-56363",
-    "product_name": "Dog Treats",
-    "category": " Pet Supplies",
-    "price": "342.42",
-    "stock_quantity": 26,
-    "supplier": "Boone, Boone and Boone",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-30373",
-    "product_name": "Facial Toner",
-    "category": "Health and Beauty",
-    "price": "399.00",
-    "stock_quantity": 100,
-    "supplier": "Andres-Andres",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-21724",
-    "product_name": "Lip Balm",
-    "category": "Health and Beauty",
-    "price": "955.13",
-    "stock_quantity": 16,
-    "supplier": "Li-Li",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-14457",
-    "product_name": "Pride and Prejudice by Jane Austen",
-    "category": "Books and Media",
-    "price": "412.72",
-    "stock_quantity": 32,
-    "supplier": "Salinas and Sons",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-55577",
-    "product_name": "Spalding NBA Zi/O Excel Basketball",
-    "category": " Sports and Outdoor Equipment",
-    "price": "993.14",
-    "stock_quantity": 57,
-    "supplier": "Fermin-Fermin",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-30474",
-    "product_name": "Sleek TV Stand",
-    "category": " Furniture and Home Decor",
-    "price": "970.81",
-    "stock_quantity": 90,
-    "supplier": "Thompson, Thompson and Thompson",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-34099",
-    "product_name": "Digital Camera",
-    "category": "Electronics",
-    "price": "338.06",
-    "stock_quantity": 92,
-    "supplier": "Butler, Butler and Butler",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-72807",
-    "product_name": "Hair Oil",
-    "category": "Health and Beauty",
-    "price": "190.85",
-    "stock_quantity": 95,
-    "supplier": "Phillips-Phillips",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-07726",
-    "product_name": "Wireless Earbuds",
-    "category": "Electronics",
-    "price": "214.14",
-    "stock_quantity": 30,
-    "supplier": "Vazquez-Vazquez",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-49412",
-    "product_name": "Electric Yogurt Maker",
-    "category": " Kitchen Appliances",
-    "price": "230.87",
+    "price": "424.78",
     "stock_quantity": 45,
     "supplier": "Ortiz-Ortiz",
-    "created_at": "2025-11-30T16:15:09"
+    "created_at": "2025-11-30T16:28:10"
   },
   {
-    "product_id": "PROD-93875",
-    "product_name": "Bluetooth FM Receiver",
-    "category": "Electronics",
-    "price": "287.54",
-    "stock_quantity": 80,
-    "supplier": "Henry-Henry",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-14743",
-    "product_name": "Elegant Crystal Ceiling Fan",
-    "category": " Furniture and Home Decor",
-    "price": "889.48",
-    "stock_quantity": 68,
-    "supplier": "Zuniga, Zuniga and Zuniga",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-76815",
-    "product_name": "Sleep Mask",
-    "category": "Health and Beauty",
-    "price": "178.29",
-    "stock_quantity": 70,
-    "supplier": "Brady Group",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-32275",
-    "product_name": "Smart Light Bulb",
-    "category": "Electronics",
-    "price": "228.09",
-    "stock_quantity": 51,
-    "supplier": "Mathis LLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-66396",
-    "product_name": "Industrial Pipe Coat Rack",
-    "category": " Furniture and Home Decor",
-    "price": "906.64",
-    "stock_quantity": 80,
-    "supplier": "Carr Inc",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-68140",
-    "product_name": "Ballpoint Pens",
-    "category": "Office Supplies",
-    "price": "419.63",
-    "stock_quantity": 85,
-    "supplier": "Pisunay-Pisunay",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-41872",
-    "product_name": "Wool Blend Coat",
+    "product_id": "PROD-73635",
+    "product_name": "Silk Blouse",
     "category": "Apparel and Fashion",
-    "price": "719.16",
-    "stock_quantity": 62,
-    "supplier": "Webb Group",
-    "created_at": "2025-11-30T16:15:09"
+    "price": "421.17",
+    "stock_quantity": 25,
+    "supplier": "Bradley-Bradley",
+    "created_at": "2025-11-30T16:28:10"
   },
   {
-    "product_id": "PROD-69590",
-    "product_name": "Portable Power Bank",
+    "product_id": "PROD-82842",
+    "product_name": "Bohemian Macrame Wall Hanging",
+    "category": " Furniture and Home Decor",
+    "price": "664.74",
+    "stock_quantity": 25,
+    "supplier": "Ballard, Ballard and Ballard",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-96876",
+    "product_name": "Wireless Earbuds",
     "category": "Electronics",
-    "price": "422.11",
-    "stock_quantity": 38,
-    "supplier": "Long, Long and Long",
-    "created_at": "2025-11-30T16:15:09"
+    "price": "101.01",
+    "stock_quantity": 58,
+    "supplier": "Crawford, Crawford and Crawford",
+    "created_at": "2025-11-30T16:28:10"
   },
   {
-    "product_id": "PROD-84705",
-    "product_name": "Melissa & Doug Deluxe Pounding Bench Wooden Toy",
-    "category": "Toys and Games",
-    "price": "248.88",
-    "stock_quantity": 95,
-    "supplier": "Carroll-Carroll",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-36255",
-    "product_name": "Facial Cleanser",
+    "product_id": "PROD-53153",
+    "product_name": "Tinted Lip Balm",
     "category": "Health and Beauty",
-    "price": "258.17",
-    "stock_quantity": 47,
-    "supplier": "Craig-Craig",
-    "created_at": "2025-11-30T16:15:09"
+    "price": "681.21",
+    "stock_quantity": 21,
+    "supplier": "Diaz-Diaz",
+    "created_at": "2025-11-30T16:28:10"
   },
   {
-    "product_id": "PROD-32891",
-    "product_name": "A Wrinkle in Time by Madeleine L'Engle",
+    "product_id": "PROD-23422",
+    "product_name": "Silicone Facial Cleansing Brush",
+    "category": "Health and Beauty",
+    "price": "220.53",
+    "stock_quantity": 74,
+    "supplier": "Barron Inc",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-39363",
+    "product_name": "Hair Spray",
+    "category": "Health and Beauty",
+    "price": "941.65",
+    "stock_quantity": 13,
+    "supplier": "Clayton PLC",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-89333",
+    "product_name": "Wireless Keyboard and Mouse Combo",
+    "category": "Electronics",
+    "price": "225.22",
+    "stock_quantity": 34,
+    "supplier": "Kirby-Kirby",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-78620",
+    "product_name": "Hasbro Gaming Trouble Game",
+    "category": "Toys and Games",
+    "price": "206.24",
+    "stock_quantity": 60,
+    "supplier": "Abbott-Abbott",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-72840",
+    "product_name": "Dry Body Brush",
+    "category": "Health and Beauty",
+    "price": "824.07",
+    "stock_quantity": 81,
+    "supplier": "Torres, Torres and Torres",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-32123",
+    "product_name": "Cuticle Remover",
+    "category": "Health and Beauty",
+    "price": "995.69",
+    "stock_quantity": 2,
+    "supplier": "Shaw, Shaw and Shaw",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-30458",
+    "product_name": "Facial Mist",
+    "category": "Health and Beauty",
+    "price": "439.62",
+    "stock_quantity": 32,
+    "supplier": "Herrera LLC",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-27264",
+    "product_name": "Electric Omelette Maker",
+    "category": " Kitchen Appliances",
+    "price": "867.46",
+    "stock_quantity": 18,
+    "supplier": "Haynes-Haynes",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-35080",
+    "product_name": "Correction Tape",
+    "category": "Office Supplies",
+    "price": "737.89",
+    "stock_quantity": 87,
+    "supplier": "Brock, Brock and Brock",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-40894",
+    "product_name": "Bowflex SelectTech Adjustable Dumbbells",
+    "category": " Sports and Outdoor Equipment",
+    "price": "513.14",
+    "stock_quantity": 9,
+    "supplier": "Casey-Casey",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-87346",
+    "product_name": "Sleek Leather Dining Chairs",
+    "category": " Furniture and Home Decor",
+    "price": "731.66",
+    "stock_quantity": 16,
+    "supplier": "Jones, Jones and Jones",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-88413",
+    "product_name": "Foot Mask",
+    "category": "Health and Beauty",
+    "price": "694.32",
+    "stock_quantity": 89,
+    "supplier": "Todd-Todd",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-87259",
+    "product_name": "Jenga Classic Game",
+    "category": "Toys and Games",
+    "price": "394.47",
+    "stock_quantity": 63,
+    "supplier": "Ruiz Inc",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-64844",
+    "product_name": "Melissa & Doug Water Wow! Reusable Coloring Book",
+    "category": "Toys and Games",
+    "price": "687.85",
+    "stock_quantity": 95,
+    "supplier": "Hancock-Hancock",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-34867",
+    "product_name": "The Secret by Rhonda Byrne",
     "category": "Books and Media",
-    "price": "856.70",
-    "stock_quantity": 45,
-    "supplier": "Craig, Craig and Craig",
-    "created_at": "2025-11-30T16:15:09"
+    "price": "256.59",
+    "stock_quantity": 76,
+    "supplier": "Bowers Group",
+    "created_at": "2025-11-30T16:28:10"
   },
   {
-    "product_id": "PROD-57660",
-    "product_name": "Cat Scratching Post",
+    "product_id": "PROD-29276",
+    "product_name": "Polo Shirt",
+    "category": "Apparel and Fashion",
+    "price": "588.21",
+    "stock_quantity": 80,
+    "supplier": "Holloway-Holloway",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-48261",
+    "product_name": "Callaway Golf Men's Strata Complete Golf Set",
+    "category": " Sports and Outdoor Equipment",
+    "price": "407.26",
+    "stock_quantity": 80,
+    "supplier": "Vergara and Sons",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-34461",
+    "product_name": "Reusable Makeup Remover Pads",
+    "category": "Health and Beauty",
+    "price": "258.15",
+    "stock_quantity": 100,
+    "supplier": "Huff-Huff",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-45032",
+    "product_name": "Bird Cage Door Lock",
     "category": " Pet Supplies",
-    "price": "708.92",
+    "price": "772.89",
+    "stock_quantity": 35,
+    "supplier": "Medina-Medina",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-21457",
+    "product_name": "Hasbro Gaming Guess Who? Classic Game",
+    "category": "Toys and Games",
+    "price": "473.38",
+    "stock_quantity": 64,
+    "supplier": "Patel Inc",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-08515",
+    "product_name": "Dog Bed",
+    "category": " Pet Supplies",
+    "price": "923.14",
+    "stock_quantity": 62,
+    "supplier": "Barton-Barton",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-47474",
+    "product_name": "The Stranger by Albert Camus",
+    "category": "Books and Media",
+    "price": "423.79",
+    "stock_quantity": 4,
+    "supplier": "Frank LLC",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-51303",
+    "product_name": "Small Animal Exercise Ball",
+    "category": " Pet Supplies",
+    "price": "662.91",
+    "stock_quantity": 13,
+    "supplier": "Dennis, Dennis and Dennis",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-21321",
+    "product_name": "Classic Crystal Wall Sconces",
+    "category": " Furniture and Home Decor",
+    "price": "653.62",
+    "stock_quantity": 52,
+    "supplier": "Coronel-Coronel",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-47130",
+    "product_name": "Puffer Jacket",
+    "category": "Apparel and Fashion",
+    "price": "277.05",
     "stock_quantity": 33,
-    "supplier": "Little, Little and Little",
-    "created_at": "2025-11-30T16:15:09"
+    "supplier": "Lawrence LLC",
+    "created_at": "2025-11-30T16:28:10"
   },
   {
-    "product_id": "PROD-96482",
-    "product_name": "Mid-Century Modern Bar Cart",
-    "category": " Furniture and Home Decor",
-    "price": "952.50",
-    "stock_quantity": 59,
-    "supplier": "Guzman-Guzman",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-68541",
-    "product_name": "Wipex Natural Gym & Fitness Equipment Wipes",
-    "category": " Sports and Outdoor Equipment",
-    "price": "422.80",
-    "stock_quantity": 67,
-    "supplier": "Manalo, Manalo and Manalo",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-00174",
-    "product_name": "Callaway Golf Supersoft Golf Balls",
-    "category": " Sports and Outdoor Equipment",
-    "price": "697.65",
-    "stock_quantity": 67,
-    "supplier": "Quintana Inc",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-42588",
-    "product_name": "Fish Tank Filter",
+    "product_id": "PROD-21344",
+    "product_name": "Cat Carrier",
     "category": " Pet Supplies",
-    "price": "471.21",
-    "stock_quantity": 5,
-    "supplier": "Larson LLC",
-    "created_at": "2025-11-30T16:15:09"
+    "price": "769.57",
+    "stock_quantity": 68,
+    "supplier": "Nicolas and Sons",
+    "created_at": "2025-11-30T16:28:10"
   },
   {
-    "product_id": "PROD-91945",
-    "product_name": "Minimalist Floating Wall Shelves",
-    "category": " Furniture and Home Decor",
-    "price": "889.85",
+    "product_id": "PROD-02420",
+    "product_name": "Coleman Sundome Tent",
+    "category": " Sports and Outdoor Equipment",
+    "price": "153.30",
+    "stock_quantity": 88,
+    "supplier": "Domingo Ltd",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-10904",
+    "product_name": "Tablet",
+    "category": "Electronics",
+    "price": "543.60",
+    "stock_quantity": 88,
+    "supplier": "Phelps Group",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-95772",
+    "product_name": "Dog Toothbrush and Toothpaste Set",
+    "category": " Pet Supplies",
+    "price": "576.73",
+    "stock_quantity": 0,
+    "supplier": "Vargas, Vargas and Vargas",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-07459",
+    "product_name": "Coleman Sundome Tent",
+    "category": " Sports and Outdoor Equipment",
+    "price": "641.67",
+    "stock_quantity": 16,
+    "supplier": "Clark, Clark and Clark",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-72912",
+    "product_name": "Lace Trim Camisole",
+    "category": "Apparel and Fashion",
+    "price": "755.87",
     "stock_quantity": 3,
-    "supplier": "Charles-Charles",
-    "created_at": "2025-11-30T16:15:09"
+    "supplier": "Zhou-Zhou",
+    "created_at": "2025-11-30T16:28:10"
   },
   {
-    "product_id": "PROD-90215",
+    "product_id": "PROD-25842",
+    "product_name": "LEGO Disney Frozen II Elsa's Jewelry Box Creation Building Kit",
+    "category": "Toys and Games",
+    "price": "808.23",
+    "stock_quantity": 100,
+    "supplier": "Henry, Henry and Henry",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-76821",
+    "product_name": "The Girl with the Dragon Tattoo by Stieg Larsson",
+    "category": "Books and Media",
+    "price": "29.33",
+    "stock_quantity": 39,
+    "supplier": "Yang-Yang",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-44334",
+    "product_name": "Dog Training Treat Pouch",
+    "category": " Pet Supplies",
+    "price": "91.40",
+    "stock_quantity": 13,
+    "supplier": "Gray-Gray",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-14526",
+    "product_name": "Mini Bluetooth Speaker",
+    "category": "Electronics",
+    "price": "536.34",
+    "stock_quantity": 84,
+    "supplier": "Liu-Liu",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-81183",
+    "product_name": "The Catcher in the Rye by J.D. Salinger",
+    "category": "Books and Media",
+    "price": "401.39",
+    "stock_quantity": 5,
+    "supplier": "Watson-Watson",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-00910",
+    "product_name": "Cat Water Fountain",
+    "category": " Pet Supplies",
+    "price": "246.33",
+    "stock_quantity": 95,
+    "supplier": "Pittman LLC",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-04611",
+    "product_name": "Aftershave",
+    "category": "Health and Beauty",
+    "price": "134.48",
+    "stock_quantity": 32,
+    "supplier": "Francis LLC",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-51556",
+    "product_name": "Rustic Wood Wall Mirror",
+    "category": " Furniture and Home Decor",
+    "price": "362.45",
+    "stock_quantity": 25,
+    "supplier": "Holmes Ltd",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-47299",
     "product_name": "Velvet Tufted Accent Bench",
     "category": " Furniture and Home Decor",
-    "price": "543.80",
-    "stock_quantity": 24,
-    "supplier": "Kramer-Kramer",
-    "created_at": "2025-11-30T16:15:09"
+    "price": "772.47",
+    "stock_quantity": 49,
+    "supplier": "De Castro Ltd",
+    "created_at": "2025-11-30T16:28:10"
   },
   {
-    "product_id": "PROD-72511",
-    "product_name": "Bedroom Dresser with Mirror",
+    "product_id": "PROD-65451",
+    "product_name": "Hasbro Gaming Guess Who? Classic Game",
+    "category": "Toys and Games",
+    "price": "334.20",
+    "stock_quantity": 66,
+    "supplier": "Aguirre, Aguirre and Aguirre",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-89966",
+    "product_name": "Eye Cream",
+    "category": "Health and Beauty",
+    "price": "268.35",
+    "stock_quantity": 75,
+    "supplier": "Casey, Casey and Casey",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-77250",
+    "product_name": "Glamorous Vanity Set",
     "category": " Furniture and Home Decor",
-    "price": "141.69",
-    "stock_quantity": 86,
-    "supplier": "Brown-Brown",
-    "created_at": "2025-11-30T16:15:09"
+    "price": "461.30",
+    "stock_quantity": 84,
+    "supplier": "De Guzman, De Guzman and De Guzman",
+    "created_at": "2025-11-30T16:28:10"
   },
   {
-    "product_id": "PROD-60175",
-    "product_name": "Maglite LED 3-Cell D Flashlight",
+    "product_id": "PROD-63929",
+    "product_name": "Classic Wingback Armchair",
+    "category": " Furniture and Home Decor",
+    "price": "518.15",
+    "stock_quantity": 85,
+    "supplier": "Morris-Morris",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-07397",
+    "product_name": "Desk Pen and Pencil Holder",
+    "category": "Office Supplies",
+    "price": "995.47",
+    "stock_quantity": 85,
+    "supplier": "Arias-Arias",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-23774",
+    "product_name": "Wireless Charging Stand",
+    "category": "Electronics",
+    "price": "765.37",
+    "stock_quantity": 23,
+    "supplier": "Preston-Preston",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-21763",
+    "product_name": "Facial Cleansing Brush",
+    "category": "Health and Beauty",
+    "price": "842.01",
+    "stock_quantity": 78,
+    "supplier": "Barrett-Barrett",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-33061",
+    "product_name": "Striped Sweater",
+    "category": "Apparel and Fashion",
+    "price": "700.88",
+    "stock_quantity": 70,
+    "supplier": "Lopez PLC",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-20921",
+    "product_name": "Smart Coffee Maker",
+    "category": "Electronics",
+    "price": "75.80",
+    "stock_quantity": 10,
+    "supplier": "Gibson PLC",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-88123",
+    "product_name": "AmazonBasics Neoprene Dumbbell Pairs and Sets",
     "category": " Sports and Outdoor Equipment",
-    "price": "364.17",
-    "stock_quantity": 93,
-    "supplier": "Little-Little",
-    "created_at": "2025-11-30T16:15:09"
+    "price": "664.91",
+    "stock_quantity": 81,
+    "supplier": "Greer PLC",
+    "created_at": "2025-11-30T16:28:10"
   },
   {
-    "product_id": "PROD-13239",
-    "product_name": "Electric Ice Cream Maker",
+    "product_id": "PROD-95808",
+    "product_name": "Body Oil",
+    "category": "Health and Beauty",
+    "price": "741.01",
+    "stock_quantity": 77,
+    "supplier": "Yates and Sons",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-87432",
+    "product_name": "Marble Top Side Table",
+    "category": " Furniture and Home Decor",
+    "price": "288.51",
+    "stock_quantity": 38,
+    "supplier": "Cortez-Cortez",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-12903",
+    "product_name": "Castor Oil",
+    "category": "Health and Beauty",
+    "price": "958.50",
+    "stock_quantity": 33,
+    "supplier": "Hu LLC",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-40768",
+    "product_name": "Intex Challenger K1 Inflatable Kayak Set with Paddle and Pump",
+    "category": " Sports and Outdoor Equipment",
+    "price": "959.84",
+    "stock_quantity": 49,
+    "supplier": "Moran, Moran and Moran",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-00137",
+    "product_name": "Cat Brush",
+    "category": " Pet Supplies",
+    "price": "802.74",
+    "stock_quantity": 89,
+    "supplier": "Higgins-Higgins",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-18307",
+    "product_name": "Smart Scale",
+    "category": "Electronics",
+    "price": "464.85",
+    "stock_quantity": 2,
+    "supplier": "Hartman-Hartman",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-90857",
+    "product_name": "Makeup Setting Spray",
+    "category": "Health and Beauty",
+    "price": "480.42",
+    "stock_quantity": 92,
+    "supplier": "Morton PLC",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-97348",
+    "product_name": "Coleman Portable Camping Quad Chair with 4-Can Cooler",
+    "category": " Sports and Outdoor Equipment",
+    "price": "320.52",
+    "stock_quantity": 94,
+    "supplier": "Serrano LLC",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-49077",
+    "product_name": "Body Spray",
+    "category": "Health and Beauty",
+    "price": "437.96",
+    "stock_quantity": 49,
+    "supplier": "Cohen-Cohen",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-83306",
+    "product_name": "Small Animal Hay Feeder",
+    "category": " Pet Supplies",
+    "price": "538.92",
+    "stock_quantity": 75,
+    "supplier": "Mcbride-Mcbride",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-08307",
+    "product_name": "Electric Pancake Maker",
     "category": " Kitchen Appliances",
-    "price": "263.95",
-    "stock_quantity": 52,
-    "supplier": "Holt-Holt",
-    "created_at": "2025-11-30T16:15:09"
+    "price": "804.11",
+    "stock_quantity": 18,
+    "supplier": "Benson Ltd",
+    "created_at": "2025-11-30T16:28:10"
   },
   {
-    "product_id": "PROD-58562",
-    "product_name": "Harry Potter and the Chamber of Secrets by J.K. Rowling",
+    "product_id": "PROD-20474",
+    "product_name": "Graphic Print T-Shirt",
+    "category": "Apparel and Fashion",
+    "price": "334.70",
+    "stock_quantity": 89,
+    "supplier": "Dominguez, Dominguez and Dominguez",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-53584",
+    "product_name": "CAP Barbell Coated Hex Dumbbell Weights",
+    "category": " Sports and Outdoor Equipment",
+    "price": "763.41",
+    "stock_quantity": 62,
+    "supplier": "Olson, Olson and Olson",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-79530",
+    "product_name": "Rubber Bands",
+    "category": "Office Supplies",
+    "price": "225.47",
+    "stock_quantity": 48,
+    "supplier": "Chavez, Chavez and Chavez",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-16719",
+    "product_name": "Smart Light Bulb",
+    "category": "Electronics",
+    "price": "292.32",
+    "stock_quantity": 91,
+    "supplier": "Galvan, Galvan and Galvan",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-21544",
+    "product_name": "A-Line Skirt",
+    "category": "Apparel and Fashion",
+    "price": "545.65",
+    "stock_quantity": 7,
+    "supplier": "Pardilla and Sons",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-75593",
+    "product_name": "Makeup Remover",
+    "category": "Health and Beauty",
+    "price": "110.83",
+    "stock_quantity": 49,
+    "supplier": "Gallegos-Gallegos",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-03021",
+    "product_name": "Rustic Wooden Dining Table",
+    "category": " Furniture and Home Decor",
+    "price": "117.68",
+    "stock_quantity": 49,
+    "supplier": "Stokes-Stokes",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-18527",
+    "product_name": "Kershaw Cryo Pocket Knife",
+    "category": " Sports and Outdoor Equipment",
+    "price": "972.80",
+    "stock_quantity": 28,
+    "supplier": "Maldonado PLC",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-79997",
+    "product_name": "Collagen Serum",
+    "category": "Health and Beauty",
+    "price": "282.82",
+    "stock_quantity": 38,
+    "supplier": "Rangel PLC",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-53089",
+    "product_name": "Desk Pen and Pencil Holder",
+    "category": "Office Supplies",
+    "price": "467.99",
+    "stock_quantity": 11,
+    "supplier": "Diaz and Sons",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-22467",
+    "product_name": "Eye Gel Patches",
+    "category": "Health and Beauty",
+    "price": "229.14",
+    "stock_quantity": 2,
+    "supplier": "Arroyo-Arroyo",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-28733",
+    "product_name": "Car Dash Cam",
+    "category": "Electronics",
+    "price": "531.12",
+    "stock_quantity": 16,
+    "supplier": "Villa Group",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-82045",
+    "product_name": "Zippo Refillable Hand Warmers",
+    "category": " Sports and Outdoor Equipment",
+    "price": "993.02",
+    "stock_quantity": 90,
+    "supplier": "Skinner Ltd",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-84292",
+    "product_name": "LEGO DUPLO My First Number Train Toy",
+    "category": "Toys and Games",
+    "price": "771.71",
+    "stock_quantity": 70,
+    "supplier": "Curry-Curry",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-55283",
+    "product_name": "Sheath Dress",
+    "category": "Apparel and Fashion",
+    "price": "563.81",
+    "stock_quantity": 86,
+    "supplier": "Ramos Ltd",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-00321",
+    "product_name": "AmazonBasics Neoprene Dumbbell Pairs and Sets",
+    "category": " Sports and Outdoor Equipment",
+    "price": "222.30",
+    "stock_quantity": 42,
+    "supplier": "Le PLC",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-39817",
+    "product_name": "1984 by George Orwell",
     "category": "Books and Media",
-    "price": "849.85",
-    "stock_quantity": 19,
-    "supplier": "Schwartz, Schwartz and Schwartz",
-    "created_at": "2025-11-30T16:15:09"
+    "price": "367.42",
+    "stock_quantity": 86,
+    "supplier": "Joseph-Joseph",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-70037",
+    "product_name": "Electric Yogurt Maker",
+    "category": " Kitchen Appliances",
+    "price": "139.46",
+    "stock_quantity": 51,
+    "supplier": "Hensley Ltd",
+    "created_at": "2025-11-30T16:28:10"
   },
   {
     "product_id": "PROD-66410",
-    "product_name": "Headphones",
-    "category": "Electronics",
-    "price": "233.81",
-    "stock_quantity": 83,
-    "supplier": "Samonte-Samonte",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-88743",
-    "product_name": "Smart Lock",
-    "category": "Electronics",
-    "price": "334.13",
-    "stock_quantity": 60,
-    "supplier": "Aquino-Aquino",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-77089",
-    "product_name": "Vintage Distressed Area Rug",
-    "category": " Furniture and Home Decor",
-    "price": "80.41",
-    "stock_quantity": 35,
-    "supplier": "Olson-Olson",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-86548",
-    "product_name": "Drones",
-    "category": "Electronics",
-    "price": "459.83",
-    "stock_quantity": 40,
-    "supplier": "Rivas Ltd",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-43487",
-    "product_name": "Fish Tank Filter",
-    "category": " Pet Supplies",
-    "price": "885.35",
-    "stock_quantity": 41,
-    "supplier": "Foster Ltd",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-97059",
-    "product_name": "Vintage Brass Table Lamp",
-    "category": " Furniture and Home Decor",
-    "price": "755.27",
-    "stock_quantity": 1,
-    "supplier": "Newman, Newman and Newman",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-49966",
-    "product_name": "Wireless Charging Pad",
-    "category": "Electronics",
-    "price": "106.97",
-    "stock_quantity": 23,
-    "supplier": "Foley-Foley",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-46916",
-    "product_name": "Sleek Black Leather Sofa",
-    "category": " Furniture and Home Decor",
-    "price": "576.73",
-    "stock_quantity": 36,
-    "supplier": "Yang and Sons",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-19468",
-    "product_name": "Play-Doh Sweet Shoppe Cookie Creations",
-    "category": "Toys and Games",
-    "price": "696.73",
-    "stock_quantity": 40,
-    "supplier": "Dean, Dean and Dean",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-20537",
-    "product_name": "Striped Sweater",
-    "category": "Apparel and Fashion",
-    "price": "743.37",
-    "stock_quantity": 55,
-    "supplier": "Perkins LLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-72483",
-    "product_name": "Electric Quesadilla Maker",
-    "category": " Kitchen Appliances",
-    "price": "439.15",
-    "stock_quantity": 23,
-    "supplier": "Kelley-Kelley",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-53411",
-    "product_name": "Distressed Skinny Jeans",
-    "category": "Apparel and Fashion",
-    "price": "186.44",
-    "stock_quantity": 51,
-    "supplier": "Mathis Ltd",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-36545",
-    "product_name": "CamelBak Podium Chill Insulated Water Bottle",
-    "category": " Sports and Outdoor Equipment",
-    "price": "861.65",
-    "stock_quantity": 50,
-    "supplier": "Panganiban Ltd",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-94422",
-    "product_name": "Classic Crystal Chandelier",
-    "category": " Furniture and Home Decor",
-    "price": "271.98",
-    "stock_quantity": 21,
-    "supplier": "Beil, Beil and Beil",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-66867",
-    "product_name": "Electric Ice Cream Maker",
-    "category": " Kitchen Appliances",
-    "price": "855.14",
-    "stock_quantity": 7,
-    "supplier": "Cruz, Cruz and Cruz",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-49349",
-    "product_name": "Food Dehydrator",
-    "category": " Kitchen Appliances",
-    "price": "836.16",
-    "stock_quantity": 91,
-    "supplier": "Reynolds LLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-94941",
-    "product_name": "Minimalist Bedside Table",
-    "category": " Furniture and Home Decor",
-    "price": "439.71",
-    "stock_quantity": 29,
-    "supplier": "Hanson-Hanson",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-22106",
-    "product_name": "Desk Drawer Knobs",
-    "category": "Office Supplies",
-    "price": "120.77",
-    "stock_quantity": 90,
-    "supplier": "Pearson LLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-78863",
-    "product_name": "Wipex Natural Gym & Fitness Equipment Wipes",
-    "category": " Sports and Outdoor Equipment",
-    "price": "541.71",
-    "stock_quantity": 36,
-    "supplier": "Murphy, Murphy and Murphy",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-59228",
-    "product_name": "Hooded Sweatshirt",
-    "category": "Apparel and Fashion",
-    "price": "431.91",
-    "stock_quantity": 44,
-    "supplier": "Meyers-Meyers",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-06023",
-    "product_name": "Electric Can Opener",
-    "category": " Kitchen Appliances",
-    "price": "943.21",
-    "stock_quantity": 37,
-    "supplier": "Williamson-Williamson",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-23447",
-    "product_name": "Farmhouse Style Kitchen Island",
-    "category": " Furniture and Home Decor",
-    "price": "453.12",
-    "stock_quantity": 49,
-    "supplier": "Powell-Powell",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-72787",
-    "product_name": "Electric Ice Shaver",
-    "category": " Kitchen Appliances",
-    "price": "456.40",
-    "stock_quantity": 42,
-    "supplier": "Lorenzo, Lorenzo and Lorenzo",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-53964",
-    "product_name": "Tess of the d'Urbervilles by Thomas Hardy",
-    "category": "Books and Media",
-    "price": "125.27",
-    "stock_quantity": 6,
-    "supplier": "Larsen-Larsen",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-50930",
-    "product_name": "Linen Button-Up Shirt",
-    "category": "Apparel and Fashion",
-    "price": "362.06",
-    "stock_quantity": 46,
-    "supplier": "Perkins-Perkins",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-37914",
-    "product_name": "Smartwatch",
-    "category": "Electronics",
-    "price": "509.40",
-    "stock_quantity": 29,
-    "supplier": "Aguirre Group",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-22908",
-    "product_name": "Foot Mask",
+    "product_name": "Hydrating Face Mask",
     "category": "Health and Beauty",
-    "price": "979.60",
-    "stock_quantity": 46,
-    "supplier": "Lyons Group",
-    "created_at": "2025-11-30T16:15:09"
+    "price": "427.73",
+    "stock_quantity": 63,
+    "supplier": "Shah-Shah",
+    "created_at": "2025-11-30T16:28:10"
   },
   {
-    "product_id": "PROD-91741",
-    "product_name": "Crayola Inspiration Art Case Coloring Set",
-    "category": "Toys and Games",
-    "price": "559.05",
-    "stock_quantity": 4,
-    "supplier": "Domingo-Domingo",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-78307",
-    "product_name": "Envelopes",
-    "category": "Office Supplies",
-    "price": "814.11",
-    "stock_quantity": 32,
-    "supplier": "Samonte LLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-74855",
-    "product_name": "Wireless Charging Pad",
-    "category": "Electronics",
-    "price": "773.63",
-    "stock_quantity": 82,
-    "supplier": "De Castro, De Castro and De Castro",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-23639",
-    "product_name": "Eyelash Curler",
-    "category": "Health and Beauty",
-    "price": "577.33",
-    "stock_quantity": 60,
-    "supplier": "Robertson-Robertson",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-31728",
-    "product_name": "Classic White T-Shirt",
-    "category": "Apparel and Fashion",
-    "price": "180.78",
-    "stock_quantity": 14,
-    "supplier": "Schmidt, Schmidt and Schmidt",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-11759",
-    "product_name": "East of Eden by John Steinbeck",
-    "category": "Books and Media",
-    "price": "335.17",
-    "stock_quantity": 79,
-    "supplier": "Quinn-Quinn",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-41762",
-    "product_name": "Envelopes",
-    "category": "Office Supplies",
-    "price": "903.96",
-    "stock_quantity": 34,
-    "supplier": "Young, Young and Young",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-14731",
-    "product_name": "Pleated Mini Skirt",
-    "category": "Apparel and Fashion",
-    "price": "154.89",
-    "stock_quantity": 9,
-    "supplier": "Melton-Melton",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-96628",
-    "product_name": "Bluetooth FM Transmitter",
-    "category": "Electronics",
-    "price": "370.73",
-    "stock_quantity": 88,
-    "supplier": "Barcelon, Barcelon and Barcelon",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-33900",
-    "product_name": "Scandinavian Style Dining Chairs",
+    "product_id": "PROD-64275",
+    "product_name": "Cozy Faux Fur Throw Blanket",
     "category": " Furniture and Home Decor",
-    "price": "62.25",
-    "stock_quantity": 61,
-    "supplier": "Simpson PLC",
-    "created_at": "2025-11-30T16:15:09"
+    "price": "222.17",
+    "stock_quantity": 89,
+    "supplier": "Curry Group",
+    "created_at": "2025-11-30T16:28:10"
   },
   {
-    "product_id": "PROD-19571",
-    "product_name": "Desk Cable Management Box",
-    "category": "Office Supplies",
-    "price": "352.31",
-    "stock_quantity": 58,
-    "supplier": "Mcguire, Mcguire and Mcguire",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-12756",
-    "product_name": "Cat Litter Box",
-    "category": " Pet Supplies",
-    "price": "75.12",
-    "stock_quantity": 4,
-    "supplier": "Ordo\u00f1ez, Ordo\u00f1ez and Ordo\u00f1ez",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-19352",
-    "product_name": "Rawlings Official League Recreational Baseballs",
+    "product_id": "PROD-21573",
+    "product_name": "Coleman Portable Camping Quad Chair with 4-Can Cooler",
     "category": " Sports and Outdoor Equipment",
-    "price": "552.63",
-    "stock_quantity": 37,
-    "supplier": "Cross, Cross and Cross",
-    "created_at": "2025-11-30T16:15:09"
+    "price": "287.15",
+    "stock_quantity": 66,
+    "supplier": "Larsen Ltd",
+    "created_at": "2025-11-30T16:28:10"
   },
   {
-    "product_id": "PROD-77829",
-    "product_name": "Pride and Prejudice by Jane Austen",
-    "category": "Books and Media",
-    "price": "26.54",
-    "stock_quantity": 53,
-    "supplier": "Parker, Parker and Parker",
-    "created_at": "2025-11-30T16:15:09"
+    "product_id": "PROD-01284",
+    "product_name": "Shaving Cream",
+    "category": "Health and Beauty",
+    "price": "667.02",
+    "stock_quantity": 68,
+    "supplier": "Bass Group",
+    "created_at": "2025-11-30T16:28:10"
   },
   {
-    "product_id": "PROD-54668",
-    "product_name": "Electric Griddle",
-    "category": " Kitchen Appliances",
-    "price": "44.80",
-    "stock_quantity": 59,
-    "supplier": "Sweeney-Sweeney",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-61055",
-    "product_name": "Cropped Denim Jacket",
-    "category": "Apparel and Fashion",
-    "price": "295.37",
-    "stock_quantity": 54,
-    "supplier": "Fuentes Inc",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-84018",
-    "product_name": "Classic Wingback Chair",
+    "product_id": "PROD-71125",
+    "product_name": "Classic Tufted Ottoman",
     "category": " Furniture and Home Decor",
-    "price": "683.93",
-    "stock_quantity": 29,
-    "supplier": "Salazar, Salazar and Salazar",
-    "created_at": "2025-11-30T16:15:09"
+    "price": "164.11",
+    "stock_quantity": 17,
+    "supplier": "Contreras-Contreras",
+    "created_at": "2025-11-30T16:28:10"
   },
   {
-    "product_id": "PROD-53751",
-    "product_name": "Glamorous Crystal Chandelier",
+    "product_id": "PROD-09906",
+    "product_name": "Sleek Bar Height Table",
     "category": " Furniture and Home Decor",
-    "price": "289.91",
-    "stock_quantity": 84,
-    "supplier": "Cervantes Ltd",
-    "created_at": "2025-11-30T16:15:09"
+    "price": "449.74",
+    "stock_quantity": 22,
+    "supplier": "Goodwin-Goodwin",
+    "created_at": "2025-11-30T16:28:10"
   },
   {
-    "product_id": "PROD-14131",
+    "product_id": "PROD-65304",
+    "product_name": "Small Animal Bedding",
+    "category": " Pet Supplies",
+    "price": "890.29",
+    "stock_quantity": 24,
+    "supplier": "Pham Group",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-31621",
+    "product_name": "Mini Projector",
+    "category": "Electronics",
+    "price": "129.29",
+    "stock_quantity": 81,
+    "supplier": "Atkinson-Atkinson",
+    "created_at": "2025-11-30T16:28:10"
+  },
+  {
+    "product_id": "PROD-03949",
     "product_name": "Wilson NFL MVP Football",
     "category": " Sports and Outdoor Equipment",
-    "price": "859.62",
-    "stock_quantity": 10,
-    "supplier": "Dalton-Dalton",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-88044",
-    "product_name": "Smart TV",
-    "category": "Electronics",
-    "price": "108.63",
-    "stock_quantity": 48,
-    "supplier": "Ong-Ong",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-71364",
-    "product_name": "Cropped Hoodie",
-    "category": "Apparel and Fashion",
-    "price": "791.82",
-    "stock_quantity": 19,
-    "supplier": "Medina, Medina and Medina",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-22646",
-    "product_name": "Cable Knit Sweater",
-    "category": "Apparel and Fashion",
-    "price": "133.84",
-    "stock_quantity": 71,
-    "supplier": "Larson-Larson",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-88438",
-    "product_name": "Portable DVD Player",
-    "category": "Electronics",
-    "price": "767.27",
-    "stock_quantity": 66,
-    "supplier": "Deleon Group",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-90641",
-    "product_name": "Tea Tree Shampoo",
-    "category": "Health and Beauty",
-    "price": "272.59",
-    "stock_quantity": 46,
-    "supplier": "Oneal Inc",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-18368",
-    "product_name": "Minimalist Floating TV Stand",
-    "category": " Furniture and Home Decor",
-    "price": "503.96",
-    "stock_quantity": 8,
-    "supplier": "Mcdaniel-Mcdaniel",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-56795",
-    "product_name": "Silk Pillowcase",
-    "category": "Health and Beauty",
-    "price": "826.20",
-    "stock_quantity": 9,
-    "supplier": "Barker, Barker and Barker",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-32019",
-    "product_name": "Rustic Wooden Bedside Table",
-    "category": " Furniture and Home Decor",
-    "price": "463.15",
-    "stock_quantity": 71,
-    "supplier": "Carpenter-Carpenter",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-11546",
-    "product_name": "Foot Scrub",
-    "category": "Health and Beauty",
-    "price": "943.97",
+    "price": "759.01",
     "stock_quantity": 96,
-    "supplier": "Shelton-Shelton",
-    "created_at": "2025-11-30T16:15:09"
+    "supplier": "Armstrong, Armstrong and Armstrong",
+    "created_at": "2025-11-30T16:28:10"
   },
   {
-    "product_id": "PROD-96702",
-    "product_name": "The Stranger by Albert Camus",
-    "category": "Books and Media",
-    "price": "506.17",
-    "stock_quantity": 75,
-    "supplier": "Jordan Inc",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-21283",
-    "product_name": "Toaster Oven",
-    "category": " Kitchen Appliances",
-    "price": "451.64",
-    "stock_quantity": 7,
-    "supplier": "Cardenas, Cardenas and Cardenas",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-57071",
-    "product_name": "LE LED Camping Lantern",
+    "product_id": "PROD-89077",
+    "product_name": "G4Free 62 Inch Automatic Open Golf Umbrella",
     "category": " Sports and Outdoor Equipment",
-    "price": "984.96",
-    "stock_quantity": 8,
-    "supplier": "Chase, Chase and Chase",
-    "created_at": "2025-11-30T16:15:09"
+    "price": "985.54",
+    "stock_quantity": 3,
+    "supplier": "Avila, Avila and Avila",
+    "created_at": "2025-11-30T16:28:10"
   },
   {
-    "product_id": "PROD-81111",
-    "product_name": "Electric Quesadilla Maker",
-    "category": " Kitchen Appliances",
-    "price": "417.57",
-    "stock_quantity": 28,
-    "supplier": "Mcbride Group",
-    "created_at": "2025-11-30T16:15:09"
+    "product_id": "PROD-21346",
+    "product_name": "Velvet Tufted Accent Bench",
+    "category": " Furniture and Home Decor",
+    "price": "743.36",
+    "stock_quantity": 23,
+    "supplier": "Rios and Sons",
+    "created_at": "2025-11-30T16:28:10"
   },
   {
-    "product_id": "PROD-49393",
-    "product_name": "1984 by George Orwell",
-    "category": "Books and Media",
-    "price": "790.55",
-    "stock_quantity": 72,
-    "supplier": "Parsons, Parsons and Parsons",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-43915",
-    "product_name": "Jogger Pants",
-    "category": "Apparel and Fashion",
-    "price": "766.39",
-    "stock_quantity": 22,
-    "supplier": "Castillo Group",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-04124",
-    "product_name": "Countertop Oven",
-    "category": " Kitchen Appliances",
-    "price": "890.30",
-    "stock_quantity": 8,
-    "supplier": "Zabala Group",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-24442",
-    "product_name": "Silk Blouse",
-    "category": "Apparel and Fashion",
-    "price": "11.19",
-    "stock_quantity": 53,
-    "supplier": "Morton and Sons",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-33955",
-    "product_name": "Car Bluetooth Speakerphone",
+    "product_id": "PROD-72338",
+    "product_name": "VR Headset",
     "category": "Electronics",
-    "price": "401.23",
-    "stock_quantity": 42,
-    "supplier": "Simmons-Simmons",
-    "created_at": "2025-11-30T16:15:09"
+    "price": "262.79",
+    "stock_quantity": 40,
+    "supplier": "Swanson PLC",
+    "created_at": "2025-11-30T16:28:10"
   },
   {
-    "product_id": "PROD-20510",
-    "product_name": "Floral Print Wrap Skirt",
-    "category": "Apparel and Fashion",
-    "price": "185.01",
-    "stock_quantity": 14,
-    "supplier": "Lopez Ltd",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-76578",
-    "product_name": "Electric Gravy Warmer",
-    "category": " Kitchen Appliances",
-    "price": "375.32",
-    "stock_quantity": 27,
-    "supplier": "Drake-Drake",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-73143",
-    "product_name": "Pride and Prejudice by Jane Austen",
-    "category": "Books and Media",
-    "price": "111.10",
-    "stock_quantity": 90,
-    "supplier": "Zamora-Zamora",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-49864",
-    "product_name": "Rice Cooker and Steamer",
-    "category": " Kitchen Appliances",
-    "price": "711.07",
-    "stock_quantity": 64,
-    "supplier": "Page LLC",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-40125",
-    "product_name": "Farmhouse Style Wall Clock",
-    "category": " Furniture and Home Decor",
-    "price": "478.15",
-    "stock_quantity": 57,
-    "supplier": "Short-Short",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-81941",
-    "product_name": "Bohemian Area Rug",
-    "category": " Furniture and Home Decor",
-    "price": "228.12",
-    "stock_quantity": 41,
-    "supplier": "Gallegos-Gallegos",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-01901",
-    "product_name": "Cat Calming Collar",
-    "category": " Pet Supplies",
-    "price": "647.52",
-    "stock_quantity": 92,
-    "supplier": "Suarez-Suarez",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-72713",
-    "product_name": "Hair Spray",
-    "category": "Health and Beauty",
-    "price": "514.31",
-    "stock_quantity": 69,
-    "supplier": "Cross, Cross and Cross",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-83619",
-    "product_name": "Button-Front Skirt",
-    "category": "Apparel and Fashion",
-    "price": "164.09",
-    "stock_quantity": 49,
-    "supplier": "Collier-Collier",
-    "created_at": "2025-11-30T16:15:09"
-  },
-  {
-    "product_id": "PROD-80741",
-    "product_name": "Small Animal Cage",
-    "category": " Pet Supplies",
-    "price": "184.18",
-    "stock_quantity": 97,
-    "supplier": "Santana-Santana",
-    "created_at": "2025-11-30T16:15:09"
+    "product_id": "PROD-50501",
+    "product_name": "LEGO Ideas International Space Station Building Kit",
+    "category": "Toys and Games",
+    "price": "39.17",
+    "stock_quantity": 20,
+    "supplier": "Duncan-Duncan",
+    "created_at": "2025-11-30T16:28:10"
   }
 ]
