@@ -2,6 +2,8 @@
 
 A production-ready Data Lakehouse implementation using Apache Airflow 3.1, Delta Lake, MinIO (S3-compatible storage), and Apache Spark cluster for distributed processing.
 
+![alt text](image.png)
+
 ## 🏗️ Architecture Overview
 
 This project implements a **medallion architecture** (Bronze → Silver → Gold) with true distributed Spark processing:
@@ -511,21 +513,18 @@ docker-compose up -d airflow-webserver airflow-scheduler
 This is a **learning/portfolio project**. For production:
 
 1. **Security**:
-
    - Use secrets management (Vault, AWS Secrets Manager)
    - Enable SSL/TLS for all services
    - Implement IAM roles for MinIO
    - Use private networks
 
 2. **Scalability**:
-
    - Add more Spark workers
    - Use external metadata store (AWS Glue, Hive Metastore)
    - Implement data partitioning
    - Add resource quotas
 
 3. **Reliability**:
-
    - Enable Airflow HA with CeleryExecutor
    - Set up monitoring (Prometheus, Grafana)
    - Implement alerting
